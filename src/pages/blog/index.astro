@@ -1,18 +1,20 @@
 ---
+import { newestFirst } from '../../lib/tags';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 
 const today = new Date().toISOString().slice(0, 10);
 const posts = (await getCollection('posts'))
   .filter(p => p.data.date <= today)
-  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+  .sort(newestFirst);
 ---
 
 <BaseLayout
   title="Fantasy Ranked Blog — Rankings, Guides & New Releases"
   description="Editorial posts from Fantasy Ranked — rankings commentary, reading guides, and new release coverage for power fantasy and LitRPG."
 >
-  <div class="max-w-4xl mx-auto px-4 py-10">
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <p class="eyebrow mb-3">The archive · {posts.length} articles</p>
     <h1 class="text-3xl font-bold text-ink mb-8">All Posts</h1>
     {posts.length > 0 ? (
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
