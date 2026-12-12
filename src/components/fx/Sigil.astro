@@ -1,0 +1,13 @@
+---
+const paths = {
+  book: 'M12 2 3 5v6q0 7 9 11 9-4 9-11V5zM7 8l2 6h6l2-6-3 2-2-3-2 3z',
+  medal: 'M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v5m-5 2h10',
+  theme: 'M12 6a6 6 0 1 0 0 12 6 6 0 1 0 0-12v12M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+  die: 'M12 1 22 7v10l-10 6-10-6V7zM2 7l10-2 10 2-3 9-7 7-7-7zM5 16 12 5l7 11zM12 1v4M2 17l3-1m14 0 3 1',
+  spark: 'M12 1l3 8 7 3-7 3-3 8-3-8-7-3 7-3z',
+};
+interface Props { name: keyof typeof paths }
+---
+<svg class="sigil" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+  <path d={paths[Astro.props.name]} />
+</svg>

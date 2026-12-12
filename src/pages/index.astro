@@ -1,4 +1,5 @@
 ---
+import { newestFirst } from '../lib/tags';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BookCard from '../components/BookCard.astro';
 import PostCard from '../components/PostCard.astro';
@@ -6,7 +7,8 @@ import FeaturedAuthors from '../components/FeaturedAuthors.astro';
 import ProfessionalBand from '../components/ProfessionalBand.astro';
 import { organizationSchema } from '../lib/network';
 import { getBooks, getRecentBooks, platformUrl, PLATFORM_NAME } from '../lib/api';
-import { rankingConfig } from '../lib/rankings';
+import Horizon from '../components/fx/Horizon.astro';
+import Sigil from '../components/fx/Sigil.astro';
 import { getCollection } from 'astro:content';
 
 const today = new Date().toISOString().slice(0, 10);
@@ -17,8 +19,15 @@ const [topBooks, recentBooks, allPosts] = await Promise.all([
 ]);
 const latestPosts = allPosts
   .filter(post => post.data.date <= today)
-  .sort((a, b) => b.data.date.localeCompare(a.data.date))
+  .sort(newestFirst)
   .slice(0, 6);
+
+const categories = [
+  { label: 'Power Fantasy', href: '/rankings/top-power-fantasy-books/' },
+  { label: 'System Apocalypse', href: '/rankings/best-system-apocalypse/' },
+  { label: 'Isekai', href: '/rankings/best-isekai-novels/' },
+  { label: 'New LitRPG', href: '/rankings/new-litrpg-releases/' },
+];
 
 const websiteSchema = {
   "@context": "https://schema.org",
@@ -41,41 +50,33 @@ const orgSchema = organizationSchema({
   description="The definitive power fantasy rankings. LitRPG, progression fantasy, system apocalypse, and isekai — ranked by reader ratings and updated weekly."
   schema={[websiteSchema, orgSchema]}
 >
-  <!-- Hero -->
-  <section class="border-b border-[#2e2e2e] py-12 px-4">
-    <div class="max-w-5xl mx-auto">
-      <p class="text-sm font-semibold text-[#f59e0b] uppercase tracking-wider mb-3">Power Fantasy Rankings</p>
-      <h1 class="text-4xl sm:text-5xl font-bold text-white leading-tight max-w-2xl">
-        The best power fantasy books, ranked.
-      </h1>
-      <p class="mt-4 text-lg text-[#888] max-w-xl">
-        LitRPG, progression fantasy, system apocalypse, cultivation, and isekai — all in one place. Updated weekly from community ratings.
-      </p>
-      <div class="flex flex-wrap gap-3 mt-6">
-        <a href="/rankings/" class="bg-[#f59e0b] hover:bg-[#d97706] text-black font-semibold px-5 py-2.5 rounded transition-colors">
-          Browse Rankings
-        </a>
-        <a href="/new-releases/" class="border border-[#2e2e2e] hover:border-[#f59e0b]/50 text-[#888] hover:text-white px-5 py-2.5 rounded font-medium transition-colors">
-          New Releases
-        </a>
+  <section class="hero">
+    <Horizon />
+    <div class="max-w-6xl mx-auto px-5">
+      <p class="eyebrow">Weekly book rankings</p>
+      <h1>Power fantasy<br/><em>books, ranked.</em></h1>
+      <p class="deck text-muted">See which LitRPG, cultivation, system apocalypse and isekai books readers rate highest this week.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="/rankings/" class="action bg-brand hover:bg-brand-dark"><span><Sigil name="medal" /></span>Rankings</a>
+        <a data-pick href="/blog/"><Sigil name="die" />Roll for your next read</a>
       </div>
     </div>
   </section>
 
   <!-- Platform funnel CTA -->
-  <section class="border-b border-[#2e2e2e] bg-gradient-to-r from-[#f59e0b]/10 to-transparent px-4 py-6">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+  <section class="border-b border-border bg-gradient-to-r from-surface-3 to-transparent px-4 py-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
       <div>
-        <h2 class="text-lg font-bold text-white">Track your reading on {PLATFORM_NAME}</h2>
-        <p class="text-sm text-[#888] mt-1">Thousands of ranked books, a new-release calendar, reviews, and reading-order tools — free.</p>
+        <h2 class="text-lg font-bold text-ink">Track your reading on {PLATFORM_NAME}</h2>
+        <p class="text-sm text-muted mt-1">Thousands of ranked books, a new-release calendar, reviews, and reading-order tools — free.</p>
       </div>
-      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="shrink-0 bg-[#f59e0b] hover:bg-[#d97706] text-black font-semibold px-5 py-2.5 rounded transition-colors whitespace-nowrap">
+      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="text-center shrink-0 action bg-brand hover:bg-brand-dark text-on font-semibold px-5 py-2.5 rounded transition-colors whitespace-nowrap">
         Explore {PLATFORM_NAME} →
       </a>
     </div>
   </section>
 
-  <div class="max-w-5xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
 
     <!-- Main column -->
     <div class="lg:col-span-2 space-y-12">
@@ -84,8 +85,8 @@ const orgSchema = organizationSchema({
       {latestPosts.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">Latest Analysis</h2>
-            <a href="/blog/" class="text-sm text-[var(--color-brand)] hover:underline">All posts →</a>
+            <h2 class="text-xl font-bold text-ink">Latest analysis</h2>
+            <a href="/blog/" class="text-sm text-brand hover:underline">All posts →</a>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {latestPosts.map(post => (
@@ -105,10 +106,10 @@ const orgSchema = organizationSchema({
       {recentBooks.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">Recent Additions</h2>
-            <a href="/new-releases/" class="text-sm text-[#f59e0b] hover:underline">See all →</a>
+            <h2 class="text-xl font-bold text-ink">Recent Additions</h2>
+            <a href="/new-releases/" class="text-sm text-brand hover:underline">See all →</a>
           </div>
-          <div class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg px-4">
+          <div class="bg-surface-2 border border-border rounded-lg px-4">
             {recentBooks.map(book => (
               <BookCard book={book} showDescription={false} />
             ))}
@@ -116,42 +117,44 @@ const orgSchema = organizationSchema({
         </section>
       )}
 
-      <!-- Genre quick links -->
+      {topBooks.length > 0 && (
       <section>
-        <h2 class="text-xl font-bold text-white mb-5">Browse by Category</h2>
+        <h2 class="text-xl font-bold text-ink mb-5">Browse by Category</h2>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-          {[
-            { label: 'Power Fantasy', href: '/rankings/top-power-fantasy-books/' },
-            { label: 'System Apocalypse', href: '/rankings/best-system-apocalypse/' },
-            { label: 'Isekai', href: '/rankings/best-isekai-novels/' },
-            { label: 'New LitRPG', href: '/rankings/new-litrpg-releases/' },
-          ].map(({ label, href }) => (
+          {categories.map(({ label, href }) => (
             <a
               href={href}
-              class="bg-[#1a1a1a] border border-[#2e2e2e] hover:border-[#f59e0b]/40 rounded-lg p-4 text-sm font-medium text-[#888] hover:text-white transition-colors"
+              class="list-tile bg-surface-2 border border-border hover:border-brand/40 rounded-lg p-4 text-sm font-medium text-muted hover:text-ink transition-colors"
             >
               {label} →
             </a>
           ))}
         </div>
       </section>
+      )}
     </div>
 
     <!-- Sidebar: Top 10 this week -->
     <aside class="space-y-8">
-      <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
+      <section class="status">
         <div class="flex items-center justify-between mb-4">
-          <h2 class="font-bold text-white">Top Ranked</h2>
-          <a href="/rankings/top-power-fantasy-books/" class="text-xs text-[#f59e0b] hover:underline">Full list →</a>
+          <h2 class="font-bold text-ink">{topBooks.length ? 'Top ranked' : 'Ranking guides'}</h2>
+          <a href={topBooks.length ? "/rankings/top-power-fantasy-books/" : "/rankings/"} class="text-xs text-brand hover:underline">View all →</a>
         </div>
         {topBooks.length > 0 ? (
-          <div class="divide-y divide-[#2e2e2e]">
+          <div class="divide-y divide-border">
             {topBooks.map((book, i) => (
               <BookCard book={book} rank={i + 1} />
             ))}
           </div>
         ) : (
-          <p class="text-sm text-[#666] py-4 text-center">Loading rankings…</p>
+          <ul class="divide-y divide-border">
+            {categories.map(({ label, href }) => (
+              <li><a class="flex gap-3 items-center py-3 hover:text-brand" href={href}>
+                <Sigil name="book" />{label}
+              </a></li>
+            ))}
+          </ul>
         )}
       </section>
 

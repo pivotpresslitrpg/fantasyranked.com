@@ -1,0 +1,64 @@
+---
+const laurels = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+---
+<svg class="horizon" viewBox="0 0 800 440" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+  <defs>
+    <linearGradient id="gilt">
+      <stop stop-color="var(--bronze)" />
+      <stop offset=".24" stop-color="var(--sun)" />
+      <stop offset=".4" stop-color="var(--haze)" />
+      <stop offset=".64" stop-color="var(--sun)" />
+      <stop offset="1" stop-color="var(--bronze)" />
+    </linearGradient>
+    <pattern id="chart" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40M36 40h4v-4" fill="none" stroke="var(--color-gold)" opacity=".24"/>
+    </pattern>
+    <g id="wing" fill="var(--bronze)">
+      <path d="M-82 66A164 164 0 0 1-154-132" stroke="currentColor" stroke-width="3" fill="none"/>
+      {laurels.map(i => (
+        <g transform={`rotate(${-60+i*10} 0 -76) translate(-164 -76)`}>
+          <path d="M0 0Q-25-7-32-35Q-7-29 0 0M0 0Q23-9 25-32Q4-26 0 0" />
+        </g>
+      ))}
+    </g>
+    <g id="tower">
+      <path d="M-15 95V0H15V95M-21 0 0-51 21 0Z"/>
+      <path d="M0-50v-34l41 9-41 10" fill="var(--pennant)"/>
+      <path d="M-3 16q3-10 6 0v14h-6Z" fill="var(--sun)"/>
+    </g>
+  </defs>
+  <path fill="url(#chart)" d="M0 0H800V440H0Z"/>
+  <g transform="translate(440 230)">
+    <circle r="197" fill="var(--sky)" stroke="var(--bronze)" />
+    <circle r="188" fill="none" stroke="var(--sun)" stroke-width="6" stroke-dasharray="1 7"/>
+    {Array.from({length:24},(_,i)=><path transform={`rotate(${15*i})`} d="M0 0-14-181 14-181Z" fill="var(--sun)" opacity=".12"/>)}
+  </g>
+  <path fill="var(--ridge)" d="M0 328 165 203 203 229 252 183 361 284 479 300 634 161 673 200 730 130 800 198V440H0Z"/>
+  <path fill="var(--hill)" d="M0 370 214 237 415 335 583 285 729 202 800 246V440H0Z"/>
+  <g fill="var(--keep)">
+    <use href="#tower" x="180" y="219"/><use href="#tower" x="226" y="251"/>
+    <use href="#tower" x="679" y="242"/><use href="#tower" x="721" y="198"/>
+    <path d="M0 312 166 264 277 325 583 340 731 247 800 224V440H0Z"/>
+  </g>
+  <g transform="translate(440 230)" color="var(--bronze)">
+    <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+    <g fill="url(#gilt)" stroke="var(--shadow)" stroke-width="3" stroke-linejoin="round">
+      <path fill="none" stroke="var(--sun)" stroke-width="12" d="M-65-97H-112Q-109-32-44-26M65-97H112Q109-32 44-26"/>
+      <path d="M-12 0Q-8 48-47 52V64H47V52Q8 48 12 0Z"/>
+      <path d="M-78-116H78Q71-1 0 12Q-71-1-78-116Z"/>
+      <rect x="-86" y="-125" width="172" height="14" rx="5"/>
+      <path d="M-59 64H59L65 78H-65Z"/>
+      <path fill="var(--pennant)" d="M0-95 36-82V-61Q36-37 0-20Q-36-37-36-61V-82Z"/>
+      <path stroke="none" d="M-21-69-10-60 0-77 10-60 21-69 15-47H-15Z"/>
+    </g>
+    <path fill="var(--sun)" d="M-80-155l5 24 24 5-24 5-5 24-5-24-24-5 24-5ZM107-150l4 15 15 4-15 4-4 15-4-15-15-4 15-4Z"/>
+  </g>
+  <path fill="var(--near)" d="M0 338 253 388H618L800 310V440H0Z"/>
+  {[['II',218,344,'silver'],['I',366,308,'sun'],['III',514,370,'bronze']].map(([n,x,y,metal])=>(
+    <g transform={`translate(${x} ${y})`} fill={`var(--${metal})`}>
+      <path d="M3 0H145V134H3Z" fill="var(--keep)" stroke="var(--shadow)"/>
+      <path d="M0 0h148v8H0Z M34 8h80v46L74 68 34 54Z"/>
+      <text x="74" y="48" font-size="36" font-weight="bold" font-family="serif" text-anchor="middle" fill="var(--shadow)">{n}</text>
+    </g>
+  ))}
+</svg>
