@@ -10,6 +10,8 @@ interface Props {
 }
 
 const { book, rank, showDescription = false } = Astro.props;
+// Position bands only. The feed supplies no historical movement.
+const tier = !rank ? undefined : rank <= 3 ? 'S' : rank <= 10 ? 'A' : rank <= 20 ? 'B' : 'C';
 const authors = formatAuthors(book.authors);
 const stars = starRating(book.average_rating);
 const bookUrl = bookPlatformUrl(book);
@@ -20,11 +22,14 @@ const hasAuthorLinks = authorLinks.some((a) => a.url);
 const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
 ---
 
-<article class="flex gap-4 py-5 border-b border-border last:border-0">
-  <!-- Rank badge -->
+<article class="book flex gap-3 py-5 border-b border-border last:border-0">
   {rank && (
-    <div class={`hidden sm:flex w-8 shrink-0 pt-1 text-2xl font-bold leading-none ${rank === 1 ? 'text-brand' : rank <= 3 ? 'text-muted' : 'text-border'}`}>
-      {rank}
+    <div class="place" data-tier={tier}>
+      <svg width="40" height="46" viewBox="0 0 40 46" aria-hidden="true">
+        <path d="M20 2 38 7v15q0 13-18 22Q2 35 2 22V7Z" fill="var(--color-surface-3)" stroke="currentColor" stroke-width="2"/>
+        <text x="20" y="29" fill="currentColor" text-anchor="middle">{tier}</text>
+      </svg>
+      <span class="sr-only">Tier {tier}, rank </span>#{rank}
     </div>
   )}
 
@@ -75,7 +80,7 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
         {book.series_name}{book.series_position ? ` #${book.series_position}` : ''}
       </p>
     )}
-    <div class="flex items-center gap-3 mt-1.5">
+    <div class="flex flex-wrap items-center gap-3 mt-1.5">
       {stars && (
         <span class="text-brand text-sm" title={`${book.average_rating?.toFixed(1)} / 5`}>
           {stars}
