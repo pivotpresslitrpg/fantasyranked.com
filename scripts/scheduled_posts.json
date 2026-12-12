@@ -158,6 +158,14 @@
       "manifest": "research_sources/fantasy-book-conventions-watch-2027.json",
       "status": "published",
       "published_at": "2026-11-05"
+    },
+    {
+      "publish_date": "2026-12-15",
+      "slug": "purple-prose-fantasy",
+      "post_type": "reader_guide",
+      "draft": "scheduled_posts/purple-prose-fantasy.md",
+      "manifest": "research_sources/purple-prose-fantasy.json",
+      "status": "scheduled"
     }
   ]
 }

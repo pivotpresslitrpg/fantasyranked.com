@@ -1,0 +1,24 @@
+{
+  "researched_at": "2026-12-12",
+  "source_artifacts": [
+    {
+      "label": "blog-redesign-1212/FACTS.md lines 4, 8, 23-26, 52",
+      "sha256": "720a2d02718e4efba8b183cffdc639a4a9af1929a416f887422c5b50882bc9a7"
+    }
+  ],
+  "allowed_numbers": [],
+  "required_phrases": [
+    "purple prose",
+    "book history",
+    "without AI"
+  ],
+  "forbidden_phrases": [
+    "independent review",
+    "independent site",
+    "verified purchase"
+  ],
+  "required_links": [
+    "https://litrpgtools.com",
+    "https://www.litrpgtools.com/author/scriptorium?utm_source=fantasyranked&utm_medium=referral&utm_campaign=blog-funnel&utm_content=purple-prose-fantasy"
+  ]
+}
