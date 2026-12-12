@@ -3,7 +3,18 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
+// Two archived articles link to the undated version of this guide.
+/** @param {import('hast').Nodes} node */
+function repairCultivationLink(node) {
+  if (node.type === 'element' && node.tagName === 'a' &&
+      node.properties.href === 'https://fantasyranked.com/blog/what-is-cultivation-fiction') {
+    node.properties.href = '/blog/2026-05-25-what-is-xianxia-and-cultivation-fiction-a-complete-guide-for-new-readers/';
+  }
+  if ('children' in node) node.children.forEach(repairCultivationLink);
+}
+
 export default defineConfig({
+  markdown: { rehypePlugins: [() => repairCultivationLink] },
   site: 'https://fantasyranked.com',
   trailingSlash: 'always',
   vite: {
