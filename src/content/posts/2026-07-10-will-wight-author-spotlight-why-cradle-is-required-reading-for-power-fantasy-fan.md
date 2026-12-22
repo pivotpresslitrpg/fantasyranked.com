@@ -1,6 +1,6 @@
 ---
 title: "Will Wight Author Spotlight: Why Cradle Is Required Reading for Power Fantasy Fans"
-description: "Will Wight's Cradle series defined a generation of progression fantasy. Here's what makes his writing essential, where to start, and why his work ranks at the top of our community charts."
+description: "Will Wight's Cradle series defined a generation of progression fantasy. Here's what makes his writing essential, where to start, and why we rank his work so highly."
 date: "2026-07-10"
 type: "author_spotlight"
 author: "Fantasy Ranked Editorial"
@@ -20,7 +20,7 @@ The Cradle series operates on a cultivation framework — practitioners advance 
 
 **Lindon** — the protagonist — starts as an Unsouled, someone deemed too weak by his society to advance at all. It's a premise that sounds simple, but Wight executes it with a level of emotional specificity that makes the power progression feel earned rather than arbitrary. You feel every rank-up because you've watched Lindon struggle for it.
 
-The supporting cast, particularly **Yerin** and **Eithan**, are beloved by the community for good reason. Eithan in particular has become one of the most quoted and memed characters in progression fantasy fandom — effortlessly powerful, knowingly theatrical, and genuinely funny. According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), Cradle holds a community score that runs approximately 18% above the cultivation genre average, a gap that holds even after accounting for the series' long tenure and large reader base.
+The supporting cast, particularly **Yerin** and **Eithan**, are highlights. Eithan in particular is effortlessly powerful, knowingly theatrical, and genuinely funny.
 
 ## Will Wight's Writing Style
 
@@ -34,19 +34,17 @@ If you're coming to Will Wight cold, here is the entry path we recommend:
 
 1. **Unsouled** (Cradle, Book 1) — Free on most platforms. This is your starting point, full stop.
 2. **Soulsmith** (Cradle, Book 2) — Where the world opens up significantly.
-3. **Blackflame** (Cradle, Book 3) — The point where most readers become completely hooked.
+3. **Blackflame** (Cradle, Book 3) — The point where the series really hooks you.
 4. Continue through the series at your own pace — by Book 4 or 5, you won't need any encouragement.
 
 Wight also wrote the **Traveler's Gate** trilogy and the **Elder Empire** series before Cradle. Both are worth reading for fans who want to see his earlier style, but Cradle is unambiguously the place to start.
 
 ## How Cradle Ranks in the Broader Genre
 
-For readers navigating the wider landscape of [top power fantasy books](/rankings/top-power-fantasy-books/), Cradle sits comfortably in the conversation alongside the genre's biggest titles. It predates much of the current LitRPG and system apocalypse wave, but it directly influenced a generation of authors who are now writing the books topping our [new LitRPG releases](/rankings/new-litrpg-releases/) charts. Authors like Zogarth (**The Primal Hunter**) and J.F. Brink (**Defiance of the Fall**) are building on a template that Wight helped establish.
-
-According to community data from [LitRPGTools.com](https://litrpgtools.com), Cradle appears on more "series that got me into the genre" lists than any other cultivation title — cited by readers across dozens of community threads and recommendation posts.
+For readers navigating the wider landscape of [top power fantasy books](/rankings/top-power-fantasy-books/), Cradle sits comfortably in the conversation alongside the genre's biggest titles. It predates much of the current LitRPG and system apocalypse wave, but it directly influenced a generation of authors who are now writing the books on our [new LitRPG releases](/rankings/new-litrpg-releases/) page. Authors like Zogarth (**The Primal Hunter**) and J.F. Brink (**Defiance of the Fall**) are building on a template that Wight helped establish.
 
 ## The Bottom Line
 
 Will Wight is not an author you discover and quietly enjoy. He's an author you finish and immediately start pressing on everyone you know who reads fantasy. The Cradle series is the kind of work that earns permanent shelf space — or permanent top-of-playlist status for audiobook fans. If you haven't started it yet, **Unsouled** is free, and you have no more excuses.
 
-Browse the full [Fantasy Ranked rankings](/rankings/) to see where Cradle and other progression fantasy heavyweights land across our community charts.
+Browse the full [Fantasy Ranked rankings](/rankings/) to see where Cradle and other progression fantasy heavyweights land. You can also look up the series on [LitRPGTools.com](https://litrpgtools.com).

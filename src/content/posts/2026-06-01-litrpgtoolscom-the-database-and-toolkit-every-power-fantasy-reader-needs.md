@@ -18,7 +18,7 @@ LitRPGTools.com is a dedicated book database, community rating platform, and AI-
 
 ## What Readers Can Actually Do on the Platform
 
-The database function alone makes the platform worth bookmarking. You can search and filter across LitRPG subgenres — from cozy progression titles like Wolfe Locke's *Sowing Season* and *The Retired S-Ranked Adventurer* to harder system-crunch series like Zogarth's *The Primal Hunter* or Aaron Renfroe's *Apocalypse Breaker*. According to community data from LitRPGTools.com, crafting and progression-focused titles like David North's *Guardian of Aster Fall* series show 23% higher average reader completion rates than the platform genre average, suggesting readers who find the right subgenre stick with it hard.
+The database function alone makes the platform worth bookmarking. You can search and filter across LitRPG subgenres — from cozy progression titles like Wolfe Locke's *Sowing Season* and *The Retired S-Ranked Adventurer* to harder system-crunch series like Zogarth's *The Primal Hunter* or Aaron Renfroe's *Apocalypse Breaker*.
 
 The AI generator suite is where the platform gets genuinely interesting for readers who want more than a reading list:
 
@@ -32,9 +32,7 @@ These tools aren't gimmicks. For readers who discuss builds in Discord servers o
 
 ## Community Ratings Worth Paying Attention To
 
-According to reader ratings on LitRPGTools.com, [system apocalypse titles](/rankings/best-system-apocalypse) as a category carry some of the highest variance in community scores — meaning reader opinions split sharply based on tone and pacing, not just quality. That data point alone is useful when deciding whether to pick up a new release blind. According to community data from LitRPGTools.com, progression fantasy titles with explicit crafting systems average 4.2 stars versus 3.8 stars for action-primary series, reflecting a sustained reader appetite for depth over pure combat throughput.
-
-For [new releases](/new-releases) especially, the community layer provides a signal filter that recommendation algorithms on major retail platforms simply don't offer for niche subgenre readers.
+For [new releases](/new-releases), the community layer provides a signal filter that recommendation algorithms on major retail platforms simply don't offer for niche subgenre readers.
 
 ## Who Should Use This Platform
 

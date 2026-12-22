@@ -20,7 +20,7 @@ The **Father of Constructs series** follows Harvey Laetus, a level-5 Legendary-c
 
 By Book 3, Aaron Renfroe is no longer establishing Harvey — he's cutting loose with him. The author's introduction says it plainly: *"For those of you who wanted base-building and tons of innovation, this is the book."* That's a promise, and the opening chapters deliver on it immediately.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), crafting and base-building LitRPG titles that reach Book 3 with consistent series momentum retain approximately 78% of their initial readership — a significantly higher retention rate than action-combat series at the same point. That's a meaningful signal. Readers who stay through Book 3 of a crafting series are invested in the *systems*, not just the plot.
+Readers who stay through Book 3 of a crafting series are invested in the *systems*, not just the plot.
 
 ---
 
@@ -60,7 +60,7 @@ Aaron Renfroe's other work — including the *Apocalypse Breaker* and *Resonance
 
 **Fantasy Ranked Score: 8.6 / 10**
 **Category Rank: #4 in Crafting LitRPG**
-*(Ranked by editorial assessment and comparative community ratings on [LitRPGTools.com](https://litrpgtools.com))*
+*(Ranked by editorial assessment. The series is also worth looking up on [LitRPGTools.com](https://litrpgtools.com).)*
 
 **Best for:** Readers who loved the crafting depth of *Guardian of Aster Fall*, want the construct-building fantasy without dungeon-core tropes, and are looking for a series where the stat sheet actually tells you something meaningful about how the character thinks.
 

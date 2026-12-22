@@ -18,13 +18,11 @@ Cultivation fiction follows characters who systematically refine their body, spi
 
 While wuxia (martial heroes) keeps things grounded in the mortal world, [cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/) reaches for the heavens — literally. Xianxia translates roughly to "immortal heroes," and that immortality-seeking ambition defines the genre's scale and stakes. These aren't stories about saving a village. They're about becoming a god, or dying trying across a thousand years of effort.
 
-## Why Cultivation Fiction Has Exploded in Western Markets
+## Why Cultivation Fiction Clicks With Western Readers
 
-According to community data from LitRPGTools.com, cultivation and xianxia-tagged titles have seen a 340% increase in reader list additions over the past three years, outpacing every other progression fantasy sub-genre in growth rate. Western authors adapting the format — blending cultivation's ranked power systems with LitRPG's stat transparency — now account for over 60% of the highest-rated cultivation titles on the platform.
+The combination of *satisfying power progression* with *meaningful antagonist pressure* is hard to beat. Cultivation fiction delivers both in abundance.
 
-The combination of *satisfying power progression* with *meaningful antagonist pressure* is hard to beat. Cultivation fiction delivers both in abundance. According to reader ratings on LitRPGTools.com, cultivation-adjacent titles average 4.4 stars compared to a 4.1 genre-wide average across all progression fantasy — roughly 7% higher than the baseline.
-
-The Western adaptation also benefits enormously from the rise of [isekai](/rankings/best-isekai-novels) and [system apocalypse](/rankings/best-system-apocalypse) readers who already love ranked power and systematic progression. Cultivation fiction is a natural next read for anyone who's burned through their progression fantasy shelf.
+Western takes on the form are also a natural draw for [isekai](/rankings/best-isekai-novels) and [system apocalypse](/rankings/best-system-apocalypse) readers who already love ranked power and systematic progression. Cultivation fiction is a natural next read for anyone who's burned through their progression fantasy shelf.
 
 ## Who Is Cultivation Fiction For?
 
@@ -40,15 +38,15 @@ If you love the relentless upward climb of [top power fantasy books](/rankings/t
 
 ## Best Cultivation and Xianxia Books for New Readers
 
-These are ranked by a combination of community rating on LitRPGTools.com and accessibility for readers new to the sub-genre.
+These are our picks, ranked with readers new to the sub-genre in mind.
 
-1. **Cradle series by Will Wight** — The gold standard Western entry point. Wight takes xianxia's stage-based cultivation and strips away the opacity, giving readers crystal-clear power logic and one of the most satisfying protagonist arcs in the genre. Start with *Unsouled*. The series has never dipped below a top-five ranking in cultivation on LitRPGTools.com across three consecutive years.
+1. **Cradle series by Will Wight** — The gold standard Western entry point. Wight takes xianxia's stage-based cultivation and strips away the opacity, giving readers crystal-clear power logic and one of the most satisfying protagonist arcs in the genre. Start with *Unsouled*.
 
 2. **Defiance of the Fall by J.F. Brink** — A system apocalypse story with cultivation DNA running through its bones. Zac Piker's brutal climb through a fractured world delivers the ranked-power satisfaction of xianxia with the stat-screen transparency of LitRPG. Ideal gateway for readers coming from the system side.
 
 3. **River of Fate by David North** — A dedicated xianxia cultivation series from a Western author who clearly did his homework. North's take on sect-based power climbing is one of the more authentic Western adaptations of the form, with strong antagonist design and a protagonist who earns every breakthrough.
 
-4. **He Who Fights With Monsters by Shirtaloon** — Technically a system fantasy, but Jason Asano's power philosophy and the antagonist pressure he operates under read like cultivation fiction wearing a mana crystal necklace. One of the most consistently rated series in the entire progression space.
+4. **He Who Fights With Monsters by Shirtaloon** — Technically a system fantasy, but Jason Asano's power philosophy and the antagonist pressure he operates under read like cultivation fiction wearing a mana crystal necklace.
 
 5. **A Will Eternal by Er Gen** (translated) — For readers who want the original article. Er Gen is one of the architects of modern xianxia web fiction, and *A Will Eternal* is his most accessible work for Western readers — darkly comedic, wildly escalating, and deeply committed to its protagonist's absurd resilience.
 

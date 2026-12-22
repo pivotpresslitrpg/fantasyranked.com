@@ -22,13 +22,11 @@ Cultivation fiction, for example, is pure progression fantasy. Characters refine
 
 ## Why Does the Distinction Matter for Readers?
 
-Reader taste tends to split along this line. According to community data from LitRPGTools.com, LitRPG readers rate books with dense, visible stat progression approximately 18% higher on average than titles that keep power growth abstract. Progression fantasy readers without a strong LitRPG preference, however, rate cultivation and soft-system stories nearly as high — suggesting these are genuinely different audiences with overlapping but distinct tastes.
+Reader taste often splits along this line: some people want dense, visible stats, while others are happy with cultivation and soft-system stories.
 
-According to reader ratings on LitRPGTools.com, the top-performing titles in both categories share one trait: the power progression feels *earned*. Readers in both camps punish books where growth feels arbitrary. The difference is in the delivery mechanism — numbers on a screen versus demonstrated mastery.
+The best titles in both categories share one trait: the power progression feels *earned*. Growth that feels arbitrary sinks a book in either camp. The difference is in the delivery mechanism — numbers on a screen versus demonstrated mastery.
 
-According to community data from LitRPGTools.com, series that blend both approaches — visible systems with deep character-driven progression — account for over 60% of the highest-rated titles on the platform. That's why hybrid labels like "LitRPG Progression Fantasy" are showing up everywhere in cover copy right now.
-
-## Best Gateway Books: LitRPG vs Progression Fantasy (Ranked by Reader Appeal)
+## Best Gateway Books: LitRPG vs Progression Fantasy
 
 Here are eight books that define both lanes and make ideal entry points — browse our [top power fantasy rankings](/rankings/top-power-fantasy-books) for the deeper cuts.
 
@@ -40,11 +38,11 @@ Here are eight books that define both lanes and make ideal entry points — brow
 
 4. **The Primal Hunter by Zogarth** — A system apocalypse LitRPG with visible mechanics and long-burn character growth. Perfect if you want both: the game layer *and* deep progression arcs across a massive series.
 
-5. **Defiance of the Fall by J.F. Brink** — One of the most-read system apocalypse series in the genre. Heavy LitRPG mechanics, intense power scaling, and the kind of grinding progression that readers describe as genuinely addictive.
+5. **Defiance of the Fall by J.F. Brink** — Heavy LitRPG mechanics, intense power scaling, and grinding progression that can be genuinely addictive.
 
-6. **Overpowered Wizard: A Progression LitRPG Epic by Hunter Mythos** — A top-rated hybrid on our database that delivers exactly what the label promises: visible systems plus escalating power that doesn't stop. Great for readers who want both lanes at once.
+6. **Overpowered Wizard: A Progression LitRPG Epic by Hunter Mythos** — A hybrid that delivers exactly what the label promises: visible systems plus escalating power that doesn't stop. Great for readers who want both lanes at once.
 
-7. **Guardian of Aster Fall by David North** — A crafting-and-progression LitRPG with a loyal reader base and consistent Top 100 Kindle Bestseller performance. Scratches the build-optimization itch hard.
+7. **Guardian of Aster Fall by David North** — A crafting-and-progression LitRPG with consistent Top 100 Kindle Bestseller performance. Scratches the build-optimization itch hard.
 
 8. **Apocalypse Breaker by Aaron Renfroe** — A tightly constructed system apocalypse entry with strong LitRPG bones. Good bridge title if you're coming from post-apocalyptic fiction and want to step into the genre.
 

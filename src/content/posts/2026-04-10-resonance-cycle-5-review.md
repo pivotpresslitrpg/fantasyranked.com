@@ -20,7 +20,7 @@ Multi-volume series that sustain mechanical complexity past book three without l
 
 *The Resonance Cycle* spans three distinct worlds — Volar, Earth, and Ako — each with independent timelines, political structures, and power hierarchies. Protagonist Ty Monroe is a Divine Scion juggling allegiances to multiple gods, an inherited army of akkoan souls, a half-archangel son, and a character sheet that by book five reads like a final boss loadout. The series doesn't apologize for its complexity. It hands you an appendix and a glossary and trusts you to keep up.
 
-That trust is the right call. According to reader ratings tracked on [LitRPGTools.com](https://litrpgtools.com), serialized LitRPG series with active glossaries and character sheet updates maintain 23% higher re-read rates than those without. Renfroe leans into this — the opening character sheet in *Torn Shroud* includes eleven unspent merits, four unspent physical attribute points, a Fractal Charge system tracking three separate currencies, and a Magic Prism ability absorbing sixteen distinct magic types. This isn't bloat. This is the payoff of four books of compounding investment.
+That trust is the right call. Renfroe leans into this — the opening character sheet in *Torn Shroud* includes eleven unspent merits, four unspent physical attribute points, a Fractal Charge system tracking three separate currencies, and a Magic Prism ability absorbing sixteen distinct magic types. This isn't bloat. This is the payoff of four books of compounding investment.
 
 ---
 
@@ -40,14 +40,14 @@ Most progression fantasy series hit a wall around book four or five. Power scali
 
 The inner mind-space — where Synthesis, Zalax, Inevitability, and the Arbiters argue philosophy and tactics while Ty walks through a ruined city — is the series' most distinctive mechanical innovation. It functions simultaneously as exposition, character development, and a running commentary on the protagonist's psychological state. Ty admitting he feels helpless despite his godlike stat sheet, and then receiving three conflicting divine responses to that vulnerability, is a better use of the LitRPG format than most series manage across entire arcs.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), progression fantasy readers rank "meaningful internal conflict" as the third most important series element after power growth visibility and world consistency. *Torn Shroud* treats all three as equal priorities.
+Meaningful internal conflict matters as much as visible power growth and world consistency, and *Torn Shroud* gives all three real weight.
 
 ---
 
 ## Where It Ranks: Fantasy Ranked Verdict
 
 **Genre:** LitRPG / Progression Fantasy
-**Series Standing:** Upper tier — top 15% of multi-volume LitRPG series tracked on our LitRPG rankings
+**Series Standing:** Upper tier
 **Comparable Titles:** *Dungeon Crawler Carl*, *He Who Fights With Monsters*, Dakota Krout's *Divine Dungeon* line, David North's *Guardian of Aster Fall*
 **Best For:** Readers who want complex multi-world worldbuilding, tactical protagonists, and progression systems that actually change the story's architecture
 

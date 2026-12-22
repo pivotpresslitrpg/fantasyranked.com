@@ -28,7 +28,7 @@ The book's own introduction signals its ambitions plainly: this is the beginning
 
 For readers who gravitate toward the emotional architecture of **He Who Fights With Monsters** (Shirtaloon) or the deliberate character investment of Will Wight's **Cradle** series, *The Resonance Cycle* operates in recognizable territory. Ty's therapy-space, his whiteboard labeled "How to Treat Theontsu and Meridian," his three Arbiters manifesting in his bathroom to debate the ethics of warlock spine-melting spells — this is a series that understands that power fantasy is only satisfying when the person accumulating power is genuinely interesting to spend time with.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), LitRPG series that integrate meaningful NPC relationships alongside stat progression score approximately 23% higher in long-term reader retention than those focused primarily on mechanical advancement. *The Resonance Cycle* leans hard into that principle. Theontsu, Meridian, the knitting Seneschal Omendine, the new chef Olem who just wants to give back — these aren't backdrop characters. They are the texture that makes Ty's power feel consequential rather than abstract.
+*The Resonance Cycle* leans hard into relationships alongside the stats. Theontsu, Meridian, the knitting Seneschal Omendine, the new chef Olem who just wants to give back — these aren't backdrop characters. They are the texture that makes Ty's power feel consequential rather than abstract.
 
 ---
 
@@ -38,7 +38,7 @@ Three things stand out as genuinely competitive with the best in the genre:
 
 1. **The god-tier politics are coherent and threatening.** The opening Interlude — in which Numera, Magic, Balance, and Technology debate whether Ty should be left to fend for himself — is the kind of divine-court scene that J.F. Brink (*Defiance of the Fall*) and Zogarth (*The Primal Hunter*) have made a staple of top-tier progression fantasy. Renfroe executes it cleanly, with real stakes and Numera's barely-suppressed fury reading as both maternal and terrifying.
 
-2. **The character sheet is doing real work.** The Book 4 opening character sheet — with its layered abilities, unspent Merits, Fractal Entities, and Scion PVP Tracker — is dense but purposeful. Renfroe includes an appendix and glossary precisely because he respects that new readers exist and that continuity shouldn't exclude them. According to reader data on [LitRPGTools.com](https://litrpgtools.com), series that provide structured onboarding materials at each installment see measurably lower drop-off between books. This is smart publishing and smart storytelling at once.
+2. **The character sheet is doing real work.** The Book 4 opening character sheet — with its layered abilities, unspent Merits, Fractal Entities, and Scion PVP Tracker — is dense but purposeful. Renfroe includes an appendix and glossary precisely because he respects that new readers exist and that continuity shouldn't exclude them. This is smart publishing and smart storytelling at once.
 
 3. **The protagonist's psychology is the system.** Ty's Mind Fortress, his therapy-spirits, his careful whiteboards for social interaction — the internal architecture mirrors the external one. His struggle to feel heat in the shower is not a throwaway beat. It is the series' central metaphor made physical: how much of your humanity survives the accumulation of power? Renfroe is asking that question seriously, in a genre that too often skips past it.
 
@@ -56,7 +56,7 @@ For discovery tools and reader rankings across the best LitRPG series currently 
 
 **Fantasy Ranked Verdict: Strong Mid-Upper Tier Progression Fantasy — Series Contender**
 
-*This Dark Shore* is not a standalone entry point, but as the fourth book in an increasingly ambitious series, it earns its place among the more thoughtful progression fantasies currently running. The stat systems are meaningful, the divine politics are coherent, and Ty Monroe is one of the more psychologically realized protagonists in the genre. It does not yet challenge the absolute ceiling of the [top power fantasy books](/rankings/top-power-fantasy-books/) — the series needs a wider readership and more community data to make that case definitively — but it is clearly trending in that direction.
+*This Dark Shore* is not a standalone entry point, but as the fourth book in an increasingly ambitious series, it earns its place among the more thoughtful progression fantasies currently running. The stat systems are meaningful, the divine politics are coherent, and Ty Monroe is one of the more psychologically realized protagonists in the genre. It does not yet challenge the absolute ceiling of the [top power fantasy books](/rankings/top-power-fantasy-books/) — the series needs a wider readership to make that case definitively — but it is clearly heading in that direction.
 
 **Rating: 8.2 / 10**
 **Best For:** Readers who want emotional depth alongside stat progression, fans of multi-book LitRPG series with consistent world-building, and anyone who has ever wanted a progression fantasy that takes the cost of power seriously.

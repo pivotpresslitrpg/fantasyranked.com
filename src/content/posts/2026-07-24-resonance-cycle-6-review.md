@@ -32,7 +32,7 @@ The opening sequence of *Knight Unleashed* is a clinic in how to write a breakou
 
 What follows is not a power fantasy wish-fulfillment explosion. It's methodical. Ty adapts to the restraints through a system notification rather than a dramatic declaration. He uses layered mana types — Law and Chaos mixed deliberately to detonate his own chains — and then, in one of the extract's best beats, a rib tears through his torso, now bone-white with golden veins, and absorbs a divine-tier artifact through sheer metabolic hunger. The Mana Prism evolution sub-quest triggers. A new ability unlocks. The system rewards competence, not just power.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), series that sustain reader engagement past Book 5 typically do so by introducing system-layer complexity rather than raw stat inflation — and Renfroe is clearly working that playbook. The Awakened Mana Prism questline, the Fractal Charge system, the divine intervention rules enforced by the Great Arbiter — these are not decorative. They have mechanical consequences that drive plot.
+The best way to sustain a series past Book 5 is system-layer complexity rather than raw stat inflation — and Renfroe is clearly working that playbook. The Awakened Mana Prism questline, the Fractal Charge system, the divine intervention rules enforced by the Great Arbiter — these are not decorative. They have mechanical consequences that drive plot.
 
 ---
 
@@ -41,8 +41,6 @@ According to community data from [LitRPGTools.com](https://litrpgtools.com), ser
 Readers who come to *Knight Unleashed* from Matt Dinniman's *Dungeon Crawler Carl* will find the same pleasure in a protagonist gaming a hostile system from the inside — but where Carl operates with chaos and dark humor, Ty is surgical. He's closer in disposition to Jason Asher from *He Who Fights With Monsters* by Shirtaloon: competent, self-aware, operating in a world with explicit political and divine factions that complicate every power gain.
 
 The god-politics layer — Numera vs. Law, Aisling's gleefully unhinged commentary, Balance adjudicating a divine pact breach — is where Renfroe distinguishes himself from most progression fantasy authors. Most LitRPG keeps its gods abstract. Here they're bickering in real time over a gem the size of a building, and the outcome has direct mechanical consequences for Ty's character sheet. That integration of worldbuilding and system is closer to J.F. Brink's *Defiance of the Fall* than anything else in the current LitRPG landscape.
-
-According to reader ratings on LitRPGTools.com, system apocalypse and divine-tier LitRPG hybrids — titles that combine external world threat with personal progression — consistently rate 12% higher than pure dungeon-crawl formats among readers who finish full series. *The Resonance Cycle* sits comfortably in that category.
 
 For readers who want something in a different register — slower-paced, cozy progression — Wolfe Locke's *Sowing Season* is worth the detour. But if you're here for contested power, faction war, and a protagonist punching through divine-tier obstacles with a bone that just grew golden veins, *Knight Unleashed* is the stronger pick.
 
@@ -56,8 +54,6 @@ Three things stand out specifically:
 2. **The villain infrastructure is credible.** Hadarken draining a terrified Vat Master's life force to power a domain-interruption orb is a strong scene — it makes the antagonists feel genuinely dangerous, not just numerically superior.
 3. **The multi-front structure respects reader intelligence.** Ty is escaping. Maria is recruiting. Sequoia is coordinating incursion points. Hadarken is breaching the perimeter. Renfroe trusts readers to track a four-front simultaneous operation without hand-holding — and it pays off in tension.
 
-According to community data from LitRPGTools.com, multi-POV system apocalypse structures have seen a 30%+ increase in series completion rates over single-POV formats in the past two years. Renfroe was ahead of that curve.
-
 ---
 
 ## Where It Ranks
@@ -66,4 +62,4 @@ According to community data from LitRPGTools.com, multi-POV system apocalypse st
 
 *The Resonance Cycle: Knight Unleashed* is the kind of Book 6 that makes you want to go back and read Books 1 through 5 immediately. It rewards series investment with a protagonist and power system operating at peak complexity, without collapsing under its own weight. For readers who want the scale of Zogarth's *The Primal Hunter* with tighter divine-political stakes and a system that feels genuinely adversarial, this is a strong recommendation.
 
-Check the [new LitRPG releases](/new-releases/) page for current availability, and browse the [top power fantasy rankings](/rankings/top-power-fantasy-books/) to see where *The Resonance Cycle* sits against the full field. If you're building your next series read, this belongs on the list.
+Check the [new LitRPG releases](/new-releases/) page for current availability, and browse the [top power fantasy rankings](/rankings/top-power-fantasy-books/) to see where *The Resonance Cycle* sits against the full field. If you're building your next series read, this belongs on the list. You can also look up the series on [LitRPGTools.com](https://litrpgtools.com).

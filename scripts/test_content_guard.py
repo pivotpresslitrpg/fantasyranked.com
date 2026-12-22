@@ -87,6 +87,51 @@ featured: false
         self.assertTrue(any("frontmatter date" in issue for issue in issues))
         self.assertTrue(any("frontmatter type" in issue for issue in issues))
 
+    def claim_issues(self, line: str, *, allow_sourced_claims: bool = False) -> list[str]:
+        body = (
+            "[Example](https://example.com) is useful. "
+            + line
+            + " "
+            + "Readers can compare clear editorial recommendations. " * 70
+        )
+        return validate_generated_content(
+            self.draft(body),
+            content_dir=self.content_dir,
+            expected_date="2026-07-28",
+            expected_type="guide",
+            platform_url="https://example.com",
+            allowed_internal_links={"/blog/", "/new-releases/"},
+            allow_sourced_claims=allow_sourced_claims,
+        )
+
+    def test_rejects_claims_credited_to_our_sites(self):
+        lines = (
+            "Community data shows cultivation is rising.",
+            "Our database lists it as a standout.",
+            "Data from [LitRPGTools.com](https://litrpgtools.com) backs this pick.",
+            "Our tracking puts it near the front.",
+            "It opens with a 5.0\u2605 rating.",
+            "It is a perfect 5.0 opener.",
+            "It holds 4.8 stars on Harem-Lit.",
+        )
+        for allow_sourced_claims in (False, True):
+            for line in lines:
+                with self.subTest(line=line, allow_sourced_claims=allow_sourced_claims):
+                    self.assertTrue(self.claim_issues(line, allow_sourced_claims=allow_sourced_claims))
+
+    def test_accepts_plain_links_opinion_and_outside_sources(self):
+        lines = (
+            "Browse the catalog on [LitRPGTools.com](https://litrpgtools.com).",
+            "[Amazon's KDP documentation](https://kdp.amazon.com/) says Sales Rank is relative.",
+            "The series runs to eleven books and the first is about 150,000 words.",
+            "We give it 8.4/10 and would start with book one.",
+            "Community ratings are one signal to read next to sales rank.",
+        )
+        for allow_sourced_claims in (False, True):
+            for line in lines:
+                with self.subTest(line=line, allow_sourced_claims=allow_sourced_claims):
+                    self.assertEqual([], self.claim_issues(line, allow_sourced_claims=allow_sourced_claims))
+
 
 if __name__ == "__main__":
     unittest.main()

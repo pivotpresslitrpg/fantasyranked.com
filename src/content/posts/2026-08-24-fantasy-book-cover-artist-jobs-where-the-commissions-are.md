@@ -12,7 +12,7 @@ faq:
   - q: "How much do book cover artists charge?"
     a: "Artists on LitRPGTools.com set their own pricing — exact, tiered, ranged, or on request. One platform rule shapes every quote: listed prices must include a commercial publishing license, so price for commercial use, not personal use."
   - q: "Is there demand for human-made book cover art?"
-    a: "Strong and growing. LitRPGTools.com requires per-image AI classification — human-made, AI-enhanced, or AI-generated — plus a recorded rights attestation, so verified human work is visible at a glance and commands its premium."
+    a: "Yes, in our view. LitRPGTools.com requires per-image AI classification — human-made, AI-enhanced, or AI-generated — plus a recorded rights attestation, so verified human work is visible at a glance."
   - q: "What art do LitRPG authors commission besides covers?"
     a: "Series branding, character art, world maps, audiobook covers, hardback interiors, typography systems, and advertising creative. Series-driven genres generate repeat commissions from a single author relationship."
 ---

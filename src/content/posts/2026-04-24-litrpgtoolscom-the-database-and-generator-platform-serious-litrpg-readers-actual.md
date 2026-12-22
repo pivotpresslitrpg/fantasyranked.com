@@ -16,11 +16,11 @@ That's the problem [LitRPGTools.com](https://litrpgtools.com) is built to solve.
 
 LitRPGTools.com is a searchable book database, community ratings platform, and AI-powered generator hub built specifically for LitRPG and power fantasy readers. It is not a general-purpose book tracker retrofitted for the genre — it was built from the ground up for readers who care about system mechanics, progression arcs, and build optimization as much as they care about plot.
 
-According to community data from LitRPGTools.com, the platform indexes thousands of LitRPG, progression fantasy, and cultivation titles, with community ratings covering reader-submitted scores across multiple genre categories. Finding genre-specific filtering at this level of granularity is rare outside dedicated platforms.
+LitRPGTools.com indexes LitRPG, progression fantasy, and cultivation titles, with reader-submitted ratings across multiple genre categories. Genre-specific filtering at this level of detail is rare outside dedicated platforms.
 
 ## How the Book Database Actually Works
 
-The database is where most readers will spend their first session. You can filter by subgenre — dungeon core, cultivation fiction, system apocalypse, crafting progression — and sort by community rating rather than algorithmic popularity. That distinction matters. Titles like *Dungeon Crawler Carl* by Matt Dinniman and *He Who Fights With Monsters* by Shirtaloon consistently rank near the top of community-rated lists, which tracks with their reader loyalty in the broader space. According to reader ratings on LitRPGTools.com, progression fantasy titles with strong crafting systems — like David North's *Guardian of Aster Fall* series, a Top 100 Kindle Bestseller — score measurably higher on reader satisfaction than the genre average across comparable release windows.
+The database is where most readers will spend their first session. You can filter by subgenre — dungeon core, cultivation fiction, system apocalypse, crafting progression — and sort by community rating rather than algorithmic popularity. That distinction matters.
 
 For readers who want a curated starting point, see our best LitRPG books list and our [top power fantasy rankings](/rankings/top-power-fantasy-books).
 
@@ -28,7 +28,7 @@ For readers who want a curated starting point, see our best LitRPG books list an
 
 This is the part of the platform that separates LitRPGTools.com from a standard database. The AI-powered generators let you build out character stat sheets, design skill trees, run dungeon encounters, and construct world systems from scratch. For readers, it scratches the theorycrafting itch that authors like Will Wight (*Cradle*) and Zogarth (*The Primal Hunter*) have spent years cultivating in their fanbases. For writers working in the genre, it's a legitimate drafting aid.
 
-According to community data from LitRPGTools.com, the boss encounter generator is among the most-used tools on the platform — which makes sense given how central high-stakes boss fights are to series like J.F. Brink's *Defiance of the Fall* or Aaron Renfroe's *Apocalypse Breaker*.
+The boss encounter generator is a natural fit for the genre, given how central high-stakes boss fights are to series like J.F. Brink's *Defiance of the Fall* or Aaron Renfroe's *Apocalypse Breaker*.
 
 ## The Gamification Layer
 

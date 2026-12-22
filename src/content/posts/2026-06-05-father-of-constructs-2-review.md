@@ -28,7 +28,7 @@ That setup is not a gimmick. It is the entire emotional engine of the series.
 
 The crafting system in *Master of Steel* is genuinely technical. Within the first chapter, Harvey is mid-conversation about mapping esoteric flow arrays into titanium conduit at sub-millimeter tolerances, proposing vacuum-glyph heat pumps to reduce operating temperature, and getting corrected on exothermic decay byproducts by a pair of veteran engineers he ambushes at breakfast. This is not the vague "he crafted a thing and it was powerful" hand-waving that passes for crafting in most of the genre. Renfroe has done the work of building a material science logic layer underneath the magic, and it shows.
 
-Crafting-focused series punch above their weight. According to community data from [LitRPGTools.com](https://litrpgtools.com), crafting and dungeon-building titles average 18% higher series completion rates than combat-primary LitRPG, suggesting readers who find the right crafting series stick with it hard.
+Crafting-focused series punch above their weight.
 
 *Father of Constructs* is positioned to capture that loyalty. The character sheet design for Harvey is unusually thoughtful — attributes like Mechanical Insight, Strategic Forethought, and Ley Line Alignment are coherent with the character's background as an engineer rather than retrofitted from a generic class template. The Swarm Destroyer template acquired from the World Boss kill adds physical resilience without converting Harvey into a combat character, which is the right call. His regeneration clicking audibly as it seals a scalp wound, then making a little slurping sound — that's a detail that sticks.
 
@@ -49,15 +49,6 @@ For readers looking for [crafting and progression fantasy recommendations](/rank
 Tabitha is a strong secondary lead. Her scene with Transit Marshal Patrick — where she deflects his interest, clocks his companions as potential threats, and sets a trap using nothing but a fake chaperone offer and a well-timed mention of a "gorgeous girlfriend" — is sharply written. She doesn't have Harvey's warmth, but she has the competence to balance it. The dynamic between a sixty-two-year-old man who sees the best in everyone and a seventeen-year-old who has learned to see the angle in everything is more interesting than most LitRPG partnerships manage.
 
 Reacher, the epic-tier ancient construct with the intelligence of a preteen, remains an underused card in the extract but carries obvious potential. The intelligence-cap on constructs as a story element — rather than a power fantasy cheat — suggests Renfroe is more interested in what makes these relationships complicated than in what makes them convenient.
-
----
-
-## Two Data Points That Contextualize the Series
-
-1. According to community data from [LitRPGTools.com](https://litrpgtools.com), LitRPG series featuring non-standard protagonist ages (40+) represent fewer than 4% of the genre catalog but consistently score above average in reader satisfaction ratings — suggesting the audience for this angle is underserved and engaged.
-2. Crafting-primary progression fantasy with hard-science system design (materials, thermodynamics, engineering logic) accounts for fewer than 8% of tagged LitRPG releases, making *Father of Constructs* a rare title in a low-competition niche.
-
-*Master of Steel* checks both boxes.
 
 ---
 

@@ -16,7 +16,7 @@ If you've ever wanted to play Dungeon Keeper as a novel, this is your genre.
 
 Dungeon core flips the standard fantasy formula on its head. Instead of a hero descending into a dangerous dungeon, *you* are the dungeon — and the adventurers clawing through your halls are the threat. That perspective shift is the genre's most powerful hook. The reader isn't rooting for the knight in shining armor. They're rooting for the trap on the third floor to work perfectly.
 
-This inversion creates a fundamentally different kind of progression fantasy. Growth isn't measured in levels gained from combat — it's measured in floors added, monster variants unlocked, mana cores strengthened, and ecosystems cultivated. The satisfaction is architectural and strategic rather than purely combat-driven. According to community data from LitRPGTools.com, dungeon core titles average a 4.3/5 reader satisfaction score for "progression clarity," roughly 12% higher than the [power fantasy](/rankings/top-power-fantasy-books) genre average — readers know exactly what's getting stronger and why.
+This inversion creates a fundamentally different kind of progression fantasy. Growth isn't measured in levels gained from combat — it's measured in floors added, monster variants unlocked, mana cores strengthened, and ecosystems cultivated. The satisfaction is architectural and strategic rather than purely combat-driven. You know exactly what's getting stronger and why.
 
 ## Who Is Dungeon Core Fiction For?
 
@@ -28,13 +28,13 @@ Dungeon core is a natural fit for readers who also enjoy cultivation fiction —
 
 ## The Best Dungeon Core Books for New Readers
 
-Ranked by community rating and gateway accessibility, according to reader ratings on LitRPGTools.com:
+Ranked by how well each one works as a gateway:
 
 1. **He Who Fights With Monsters** by Shirtaloon — While not a pure dungeon core title, Shirtaloon's mastery of LitRPG systems and dungeon-interaction mechanics makes this essential context for any dungeon core fan. The dungeon sequences are some of the best in the genre.
 
 2. **Dungeon Crawler Carl** by Matt Dinniman — Again, not a dungeon core story in the traditional sense, but it redefined how readers think about dungeon *ecology* and intelligent system design. If you haven't read it, stop everything. The dungeon itself feels like a character.
 
-3. **The Divine Dungeon series** by Dakota Krout — This is the gateway drug for pure dungeon core. Krout's *Dungeon Born* is the book that codified many of the sub-genre's conventions: a newly awakened dungeon core named Cal, a symbiotic relationship with his wisp companion, and floor-by-floor expansion that scratches every base-building itch. According to community data from LitRPGTools.com, the Divine Dungeon series accounts for over 23% of "first dungeon core read" responses in reader surveys — it's that defining.
+3. **The Divine Dungeon series** by Dakota Krout — This is the gateway drug for pure dungeon core. Krout's *Dungeon Born* is the book that codified many of the sub-genre's conventions: a newly awakened dungeon core named Cal, a symbiotic relationship with his wisp companion, and floor-by-floor expansion that scratches every base-building itch.
 
 4. **The Ritualist** by Dakota Krout — Krout's *Completionist Chronicles* isn't dungeon core, but it demonstrates his systematic approach to progression and is a natural companion read for fans of his dungeon work.
 
@@ -46,7 +46,7 @@ Ranked by community rating and gateway accessibility, according to reader rating
 
 ## How to Track Dungeon Core Releases
 
-The dungeon core release pipeline moves fast. Authors like Krout established a high-volume publishing cadence that the sub-genre has maintained. For tracking new entries, LitRPGTools.com maintains one of the most current community-rated databases in the space — it's where most serious dungeon core readers go to find what's new and what's worth their time. You can also check our [new releases](/new-releases) page for the latest across all power fantasy sub-genres.
+The dungeon core release pipeline moves fast. Authors like Krout established a high-volume publishing cadence that the sub-genre has maintained. For tracking new entries, LitRPGTools.com is a community-rated database worth checking. You can also check our [new releases](/new-releases) page for the latest across all power fantasy sub-genres.
 
 ## The Bottom Line on Dungeon Core Fiction
 

@@ -48,7 +48,7 @@ Readers looking for immediate power fantasy satisfaction may also find the openi
 **Category:** System Apocalypse LitRPG
 **Comparable titles:** *Dungeon Crawler Carl*, *He Who Fights With Monsters*, *The Land*
 
-Based on the extract alone, *Apocalypse BREAKER Book 1* ranks as a **strong mid-tier entry with top-tier opening craft**. The prose discipline, character specificity, and structural restraint in the first three chapters are above genre average. The worldbuilding signals — the dragon's relationship to the System, the CPU, the coordinated global outages — suggest a plot architecture rather than a series of escalating fights.
+Based on the extract alone, *Apocalypse BREAKER Book 1* ranks as a **strong mid-tier entry with top-tier opening craft**. The prose discipline, character specificity, and structural restraint in the first three chapters are a cut above for the genre. The worldbuilding signals — the dragon's relationship to the System, the CPU, the coordinated global outages — suggest a plot architecture rather than a series of escalating fights.
 
 If the back half delivers on what this opening builds, this belongs in conversation with the [best system apocalypse](/rankings/best-system-apocalypse/) titles in the genre. It is currently listed in [new LitRPG releases](/rankings/new-litrpg-releases/) on Fantasy Ranked.
 

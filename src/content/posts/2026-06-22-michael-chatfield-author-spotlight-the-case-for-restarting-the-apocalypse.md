@@ -24,16 +24,12 @@ The system design in his books is functional and satisfying without being overco
 
 *Restarting the Apocalypse* is Chatfield's flagship series and the ideal entry point for new readers. The premise hits the core notes of [system apocalypse](/rankings/best-system-apocalypse/) fiction — the world changes, the rules change, and ordinary survival instincts are no longer enough. But Chatfield layers in a time-loop or second-chance element that gives the protagonist a meaningful edge and raises the stakes of every decision. When you already know how the apocalypse unfolds, the question becomes whether knowledge is enough to actually change the outcome.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), *Restarting the Apocalypse* holds a perfect 5.0★ rating in the Fantasy Ranked community database — a score that places it among the highest-rated system apocalypse entries tracked on the platform. That's not a participation trophy; readers in this genre are notoriously critical and quick to drop a series if the execution doesn't match the premise.
-
 ## Michael Chatfield Reading Order for New Readers
 
-New to Chatfield? Here's the recommended entry sequence based on reader reception and thematic accessibility:
+New to Chatfield? Here's the recommended entry sequence:
 
 1. **Restarting the Apocalypse (Book 1)** — Start here. The hook is immediate, the mechanics are clear, and the second-chance framing gives you strong narrative stakes from page one.
 2. **Continue the Restarting the Apocalypse series** — If the first book lands, the series rewards continued investment. The power progression compounds meaningfully across volumes.
-
-According to reader completion data, series with a strong first-book rating above 4.7★ retain approximately 80% of readers through book three — *Restarting the Apocalypse*'s perfect score suggests strong series-stickiness for readers who connect with the premise.
 
 ## How Chatfield Compares to Other System Apocalypse Authors
 

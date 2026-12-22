@@ -44,8 +44,6 @@ Readers who enjoy the methodical early-game grind of *He Who Fights With Monster
 
 The dream sequence near the end of Chapter 2 — an ebony woman on a mountain, a shadow sent through a rune gate, and something vast and many-eyed forcing its way through a tear in space — signals clearly that the antagonist architecture of this series is operating at cosmic scale. That's ambitious for a Book 1. It's also a promise. Readers who bounced off slower-burn openings in J.F. Brink's *Defiance of the Fall* for being too slow should note: the world-threat is already on the table in chapter two here.
 
-According to reader data on [LitRPGTools.com](https://litrpgtools.com), [progression fantasy titles](/rankings/top-power-fantasy-books/) with strong pre-system character establishment rate approximately 18% higher in long-term series retention than those that open directly in the dungeon. *Divine Invasion* is betting on that curve.
-
 ---
 
 ## What the Extract Does Exceptionally Well
