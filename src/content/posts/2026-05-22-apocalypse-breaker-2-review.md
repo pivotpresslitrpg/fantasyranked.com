@@ -38,8 +38,6 @@ Renfroe answers that question well. Three specific design decisions stand out:
 
 3. **Custom class design that actually constrains.** The *Apocalypse BREAKER* class comes with a situational limitation explicitly preventing it from activating during standard offensive actions. The System does not reward "battering someone to death proactively." That's a small mechanical detail, but it's the kind of thing that separates thoughtful LitRPG design from raw stat inflation.
 
-According to community data from LitRPGTools.com, system apocalypse titles with mechanically constrained protagonists retain reader engagement approximately 40% longer across series than pure power-creep builds. *Apocalypse BREAKER* is clearly built with that principle in mind.
-
 ---
 
 ## Where Does Apocalypse BREAKER Book 2 Sit in the Genre Landscape?
@@ -58,7 +56,7 @@ The Book 2 prelude — a cold-open negotiation scene aboard a fleet flagship bet
 
 Three measurable upgrades are visible even in the early pages:
 
-1. **Structured base management.** Renfroe flags this directly in the front matter, and the promise that future books will migrate base-building detail to appendices shows a willingness to iterate on reader experience. Series that self-correct like this — see Dakota Krout's evolution across the *Dungeon Born* series — tend to improve faster than the genre average.
+1. **Structured base management.** Renfroe flags this directly in the front matter, and the promise that future books will migrate base-building detail to appendices shows a willingness to iterate on reader experience. Series that self-correct like this — see Dakota Krout's evolution across the *Dungeon Born* series — tend to improve.
 
 2. **Villain infrastructure.** The Voice/Telkazorin thread adds a layer of antagonist sophistication that pure system apocalypse titles sometimes skip. The Dragon Mage's patient, chess-player menace contrasts sharply with Dean's run-at-it approach.
 

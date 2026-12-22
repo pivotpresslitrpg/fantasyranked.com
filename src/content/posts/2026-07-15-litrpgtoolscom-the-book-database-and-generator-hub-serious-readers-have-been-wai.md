@@ -18,11 +18,9 @@ LitRPGTools.com is a dedicated book database and toolset built specifically for 
 
 The platform's database covers titles across the full subgenre spectrum: system apocalypse, cultivation, isekai, dungeon core, and progression fantasy. If you follow authors like Matt Dinniman (*Dungeon Crawler Carl*), Shirtaloon (*He Who Fights With Monsters*), Will Wight (*Cradle*), or J.F. Brink (*Defiance of the Fall*), the database treats those titles as the genre anchors they are — not as outliers buried under mainstream fantasy tags.
 
-## What Community Ratings on LitRPGTools.com Actually Reveal
+## How Community Ratings on LitRPGTools.com Help
 
-According to community data from LitRPGTools.com, titles in the system apocalypse subgenre carry a 12% higher average reader rating than the platform's overall genre mean — a signal that readers who know the genre know what they want and reward it clearly. That's the kind of signal a broad retail platform can't surface.
-
-The ratings system is paired with community reviews from readers who understand the difference between a soft progression fantasy and a hard LitRPG with full stat integration. For authors like Zogarth (*The Primal Hunter*), Dakota Krout, and Michael Chatfield, that distinction matters when matching readers to books. According to reader ratings on LitRPGTools.com, detailed stat-heavy systems consistently outperform vague "chosen one" progression arcs in reader satisfaction scores within this community.
+The ratings system is paired with community reviews from readers who understand the difference between a soft progression fantasy and a hard LitRPG with full stat integration. For authors like Zogarth (*The Primal Hunter*), Dakota Krout, and Michael Chatfield, that distinction matters when matching readers to books.
 
 ## The AI Generator Tools: Builds, Dungeons, and Boss Encounters
 
@@ -30,11 +28,9 @@ This is where the platform does something no book database has done before at sc
 
 For readers, these aren't just novelties. They're ways to engage with the mechanics that make the genre work. Build a character in the system style of *Cradle*'s Willstone progression or design a dungeon run that mirrors the chaos of *Dungeon Crawler Carl* — the generators are genre-literate in a way that general AI tools are not.
 
-According to community data from LitRPGTools.com, generator sessions average over eight minutes of engagement per user — longer than the average time spent on a book detail page. Readers aren't just browsing. They're playing with the genre's core ideas.
-
 ## Top Entry Points for New Users
 
-Ranked by community rating on LitRPGTools.com, the highest-engagement entry points for new users are:
+The best entry points for new users are:
 
 1. The LitRPG book database with subgenre filters
 2. The character build generator

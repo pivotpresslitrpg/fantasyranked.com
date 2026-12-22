@@ -1,6 +1,6 @@
 ---
 title: "Cozy LitRPG: The Complete Guide to Low-Stakes Progression Fantasy"
-description: "Cozy LitRPG is one of the fastest-growing subgenres in power fantasy — progression mechanics without relentless combat, world-ending stakes, or grimdark tone. Here's what it is, why readers love it, and the best series to start with."
+description: "Cozy LitRPG is the gentler side of power fantasy — progression mechanics without relentless combat, world-ending stakes, or grimdark tone. Here's what it is, why readers love it, and the best series to start with."
 date: "2026-04-29"
 type: "genre_explainer"
 author: "Fantasy Ranked Editorial"
@@ -34,15 +34,13 @@ The following series are standout entries in the cozy progression fantasy space:
 
 ### Farming / Village Builder Track
 
-**A Farmer's Journey** (Wolfe Locke) sits at the top of the farming-progression tier. The mechanics are specific, the protagonist is compelling, and Locke has a gift for making agricultural systems feel genuinely interesting without relying on combat to generate tension. According to reader ratings on LitRPGTools.com, this series has an exceptionally high series-continuation rate — readers who finish Book 1 almost universally continue.
+**A Farmer's Journey** (Wolfe Locke) sits at the top of the farming-progression tier. The mechanics are specific, the protagonist is compelling, and Locke has a gift for making agricultural systems feel genuinely interesting without relying on combat to generate tension.
 
 **Settlement Building** adjacent series — where the protagonist is restoring or building a community rather than just farming — also fall under the cozy umbrella. For this track, Aaron Renfroe's **Father of Constructs** has a cozy-adjacent energy in its early volumes before the stakes escalate, and there are several Royal Road-origin series that have formalized this structure into full KU releases.
 
 ### Tavern / Inn Track
 
 **The Wandering Inn** (pirateaba) is the ur-text of the category, though at 12+ million words it's not an easy entry point. For readers who want the "running a magical establishment" premise with more accessible pacing, the cozy tavern-keeper subgenre has developed several strong standalone-friendly entries.
-
-According to community data from LitRPGTools.com, the tavern-keeper premise has seen a 28% increase in new series releases over the past 18 months — reader demand is clearly outpacing supply.
 
 ### Crafting / Workshop Track
 
@@ -56,9 +54,7 @@ The honest answer: **pacing**.
 
 Standard progression fantasy generates momentum through escalating external threats. The dungeon floor gets harder, the enemy faction advances, the world's clock runs out. That structure creates a specific kind of reader urgency that cozy LitRPG doesn't have.
 
-What cozy LitRPG offers instead is **depth over speed**. The slower burn means more time in the world, more character work, more mechanical exploration of the systems the author has built. Readers who love cozy progression fantasy consistently describe re-reading the books as the test — series that get better on a second read have a particular kind of depth that urgency-driven series often sacrifice.
-
-Based on our analysis of tracked reading behavior on LitRPGTools.com, cozy LitRPG readers have higher series-completion rates and higher re-read rates than the genre average. They're more patient, more invested in world-building, and less likely to drop a series after a slow stretch.
+What cozy LitRPG offers instead is **depth over speed**. The slower burn means more time in the world, more character work, more mechanical exploration of the systems the author has built. Re-reading is a good test for cozy progression fantasy — series that get better on a second read have a particular kind of depth that urgency-driven series often sacrifice.
 
 ---
 
@@ -79,7 +75,7 @@ Skip it if:
 
 ## Where to Find More
 
-The cozy LitRPG catalog is still growing rapidly. For current community ratings and a searchable database of cozy and low-stakes progression fantasy titles, the full genre catalog is available at [LitRPGTools.com](https://litrpgtools.com). For the broader power fantasy ranking picture, see our [top power fantasy rankings](/rankings/top-power-fantasy-books) and progression fantasy guide.
+For current community ratings and a searchable database of cozy and low-stakes progression fantasy titles, the full genre catalog is available at [LitRPGTools.com](https://litrpgtools.com). For the broader power fantasy ranking picture, see our [top power fantasy rankings](/rankings/top-power-fantasy-books) and progression fantasy guide.
 
 ---
 

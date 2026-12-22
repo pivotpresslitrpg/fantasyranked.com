@@ -8,7 +8,7 @@ tags: ["litrpgtools.com", "platform features", "rankings", "audiobooks", "narrat
 featured: false
 ---
 
-We rank books for a living, so this month we're ranking something different: platform upgrades. [LitRPGTools.com](https://litrpgtools.com) — the community database that powers much of the ranking data we lean on here — shipped five significant discovery upgrades in the first half of July 2026. We ranked them by one criterion: **how much does this change how you'll actually find your next book?**
+We rank books for a living, so this month we're ranking something different: platform upgrades. [LitRPGTools.com](https://litrpgtools.com) shipped five significant discovery upgrades in the first half of July 2026. We ranked them by one criterion: **how much does this change how you'll actually find your next book?**
 
 Spoiler: the top spot wasn't close.
 
@@ -16,11 +16,11 @@ Spoiler: the top spot wasn't close.
 
 The winner by a mile. Power fantasy is an audio-heavy genre — for a big slice of readers, "what should I read next?" really means "what should I listen to next?" — and until now, no database treated the narrator as a first-class answer to that question.
 
-Now: every search result on LitRPGTools.com carries a **"Narrated by" credit**, narrators have **public profiles with market stats**, a **Top Narrated rail** on the homepage shows the genre's most-listened voices, and you can **follow a narrator** for alerts the day their next book drops. Discovering by voice is a genuinely new axis for the genre — if a favorite narrator has carried you through one series, their catalog is now a ranked reading list waiting to happen. (Narrator-credit tooling is rolling out across the site's sister platform too, so expect this axis to keep deepening.)
+Now: every search result on LitRPGTools.com carries a **"Narrated by" credit**, narrators have **public profiles with market stats**, a **Top Narrated rail** on the homepage puts the narrators themselves on show, and you can **follow a narrator** for alerts the day their next book drops. Discovering by voice is a genuinely new axis for the genre — if a favorite narrator has carried you through one series, their catalog is now a ranked reading list waiting to happen. (Narrator-credit tooling is rolling out across the site's sister platform too, so expect this axis to keep deepening.)
 
 ## 2. The Upcoming Releases Radar
 
-The homepage now runs an **Upcoming Releases rail fed by real preorder data**. That sounds small; it isn't. Release-radar duty for this genre has historically meant stitching together Discord rumors, newsletter fragments, and storefront searching. A single preorder-driven calendar for LitRPG and progression fantasy replaces all of it — and it makes our own [new LitRPG releases ranking](/rankings/new-litrpg-releases/) meaningfully easier to compile. Freshness is a ranking signal; now readers get it at the source.
+The homepage now runs an **Upcoming Releases rail fed by real preorder data**. That sounds small; it isn't. Release-radar duty for this genre has historically meant stitching together Discord rumors, newsletter fragments, and storefront searching. A single preorder-driven calendar for LitRPG and progression fantasy replaces all of it. Readers now get that freshness at the source.
 
 ## 3. The Human-Narration-Only Policy
 
@@ -36,10 +36,10 @@ Verified authors now get **readable public profile URLs**, and the platform laun
 
 ## Event MVP (Unranked, Because It Wasn't a Fair Fight)
 
-One thing we deliberately left out of the rankings: LitRPGTools.com was the **official app of LitRPG Con 2026** (July 10–12). The standalone mobile schedule planner — personal agendas with conflict resolution, venue map, con quests, a shareable QR Adventurer Card, and every panel linked to its authors' books — was used by **over 30% of attendees**, an adoption rate most official event apps never sniff. It doesn't rank on our discovery criterion because the con is over; it absolutely ranks as the month's proof that this platform can ship for a live audience under real conditions.
+One thing we deliberately left out of the rankings: LitRPGTools.com was the **official app of LitRPG Con 2026** (July 10–12). The standalone mobile schedule planner — personal agendas with conflict resolution, venue map, con quests, a shareable QR Adventurer Card, and every panel linked to its authors' books — doesn't rank on our discovery criterion because the con is over; it absolutely ranks as the month's proof that this platform can ship for a live audience under real conditions.
 
 ## The Takeaway
 
-Five upgrades, one theme: [LitRPGTools.com](https://litrpgtools.com) is betting that discovery — not just data — is what a genre platform is for, and this month's shipping pace backs it up. Our [top power fantasy rankings](/rankings/top-power-fantasy-books/) draw on community data from exactly these systems, so when the platform's discovery gets sharper, so do the rankings.
+Five upgrades, one theme: [LitRPGTools.com](https://litrpgtools.com) is betting that discovery — not just data — is what a genre platform is for, and this month's shipping pace backs it up.
 
 We'll rank next month's wave when it lands. Based on this month's pace, there will be one.

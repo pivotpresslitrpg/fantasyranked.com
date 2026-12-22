@@ -53,6 +53,6 @@ Two things, and both are right. The book-by-book evidence table (typical launch 
 
 ## The bottom line
 
-Ranked by cost: don't plan a trilogy, don't treat Book 3 as the exit, and don't judge a launch without a benchmark. The [long-running series readers rate highest](/rankings/top-power-fantasy-books/) went deep because the market rewarded depth, and the data now says so plainly.
+Ranked by cost: don't plan a trilogy, don't treat Book 3 as the exit, and don't judge a launch without a benchmark. The [long-running series on our rankings](/rankings/top-power-fantasy-books/) went deep because the market rewarded depth, and the data now says so plainly.
 
 The full report, with the position-by-position evidence and the decision lines, is at [litrpgtools.com/insights/series-launch-strategy](https://litrpgtools.com/insights/series-launch-strategy).

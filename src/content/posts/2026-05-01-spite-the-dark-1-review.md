@@ -30,7 +30,7 @@ The comparison that comes to mind fastest is *Dungeon Crawler Carl* by Matt Dinn
 
 Where something like *He Who Fights With Monsters* by Shirtaloon builds its identity around a protagonist who cheerfully breaks genre conventions, *Spite the Dark* is more controlled. Renfroe isn't subverting expectations — he's constructing them deliberately, then paying them off with action that feels earned.
 
-The Steel Shadow class acquisition scene is a prime example. Kaden doesn't stumble into a unique class through luck or plot convenience. He researches it, plans for it, lies convincingly to an automated system to secure it, and does all of this before most protagonists in the genre have finished reading their first stat screen. According to reader engagement data tracked on [LitRPGTools.com](https://litrpgtools.com), unique or locked class reveals in chapter one correlate with significantly higher early reader retention — and *Spite the Dark* deploys that beat with precision.
+The Steel Shadow class acquisition scene is a prime example. Kaden doesn't stumble into a unique class through luck or plot convenience. He researches it, plans for it, lies convincingly to an automated system to secure it, and does all of this before most protagonists in the genre have finished reading their first stat screen. A locked class reveal in chapter one is a strong hook — and *Spite the Dark* deploys that beat with precision.
 
 ---
 
@@ -72,4 +72,4 @@ Renfroe's other work — particularly *Apocalypse Breaker* and *Father of Constr
 
 If you're working through the best LitRPG books and looking for something that pairs mechanical precision with genuine narrative ambition, this belongs on that list. Readers who enjoy *The Primal Hunter* by Zogarth or *Defiance of the Fall* by J.F. Brink — series where the system exists in a world with actual geopolitical and moral weight — will find *Spite the Dark* occupying familiar and satisfying territory.
 
-Check the full [power fantasy rankings](/rankings/top-power-fantasy-books) and [new releases](/new-releases) on Fantasy Ranked to find where *Spite the Dark* sits against the current field — and whether Book 2 moves the needle.
+Check the full [power fantasy rankings](/rankings/top-power-fantasy-books) and [new releases](/new-releases) on Fantasy Ranked to find where *Spite the Dark* sits against the current field — and whether Book 2 moves the needle. You can also look up the book on [LitRPGTools.com](https://litrpgtools.com).

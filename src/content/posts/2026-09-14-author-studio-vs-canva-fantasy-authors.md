@@ -73,4 +73,4 @@ For a fantasy author making comics, Patreon art, and social graphics from their 
 
 Where the general tool wins, it wins on breadth, not on any of the five things above. Keep both. Do the genre work in the Studio and the rest wherever you already do it.
 
-Author Studio is at [litrpgtools.com/author/studio](https://litrpgtools.com/author/studio). The [power fantasy authors readers rank highest](/rankings/top-power-fantasy-books/) tend to have the most recognizable visual identities, and this is the first tool built to give a genre author one for free.
+Author Studio is at [litrpgtools.com/author/studio](https://litrpgtools.com/author/studio). A strong visual identity helps any [power fantasy](/rankings/top-power-fantasy-books/) author stand out, and this is a tool built to give a genre author one for free.

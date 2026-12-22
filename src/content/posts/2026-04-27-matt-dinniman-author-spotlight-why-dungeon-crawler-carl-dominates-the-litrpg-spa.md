@@ -20,27 +20,27 @@ Dinniman's prose stands out for one specific reason: he treats his characters as
 
 Dungeon Crawler Carl is a post-apocalyptic [system apocalypse](https://fantasyranked.com/rankings/best-system-apocalypse) LitRPG series in which Earth has been demolished by an alien civilization and its surviving humans are forced into a brutal, televised dungeon-crawling competition watched by the rest of the galaxy. Carl, a regular guy, and his ex-girlfriend's cat Princess Donut become unlikely fan favorites as they descend through increasingly dangerous dungeon floors — each one a new biome, a new political environment, and a new escalation of stakes.
 
-The series currently spans eight main entries, with the core loop of "go deeper, get stronger, survive impossible odds" never once feeling repetitive. According to reader ratings on LitRPGTools.com, Dungeon Crawler Carl holds a community rating that runs approximately 18% higher than the LitRPG genre average — a gap that has remained consistent since the series first entered community rankings.
+The series currently spans eight main entries, with the core loop of "go deeper, get stronger, survive impossible odds" never once feeling repetitive.
 
 ## Matt Dinniman's Best Books, Ranked
 
-Ranked by community rating on [LitRPGTools.com](https://litrpgtools.com) and editorial weight:
+Our order:
 
 1. **Dungeon Crawler Carl** (Book 1) — The essential starting point. Sets the voice, the stakes, and the tone perfectly.
-2. **Carl's Doomsday Scenario** (Book 2) — The series hits its stride here; widely considered the point where casual readers become obsessed.
+2. **Carl's Doomsday Scenario** (Book 2) — The series hits its stride here.
 3. **The Stars Are Dying** (Book 3) — Dinniman expands the lore aggressively; emotional gut-punch moments per page ratio is remarkably high.
 4. **A Touch of Malice** (Book 4) — The political complexity of the dungeon system becomes a full narrative engine.
-5. **The Dungeon Anarchist's Cookbook** (Book 5) — Fan favorite for its worldbuilding reveals and escalating consequences.
+5. **The Dungeon Anarchist's Cookbook** (Book 5) — A standout for its worldbuilding reveals and escalating consequences.
 
 ## Who Should Read Matt Dinniman?
 
-Dinniman is the right author for you if you want LitRPG that has genuine literary ambition without sacrificing genre satisfaction. Readers who love [progression fantasy](/rankings/top-power-fantasy-books) and want their power scaling to mean something emotionally — not just numerically — will find exactly that here. According to community data from LitRPGTools.com, readers who rate Dungeon Crawler Carl highly also frequently rate He Who Fights With Monsters by Shirtaloon and The Primal Hunter by Zogarth in their top five, suggesting a strong overlap with readers who want systems *and* story in equal measure.
+Dinniman is the right author for you if you want LitRPG that has genuine literary ambition without sacrificing genre satisfaction. Readers who love [progression fantasy](/rankings/top-power-fantasy-books) and want their power scaling to mean something emotionally — not just numerically — will find exactly that here.
 
 If you're newer to the genre and trying to figure out where LitRPG can go at its ceiling, Dungeon Crawler Carl is the clearest answer available. It belongs in the same conversation as Will Wight's Cradle series and Dakota Krout's work when discussing authors who have genuinely expanded what progression fantasy can accomplish.
 
 ## Where to Start With Matt Dinniman
 
-Start with Book 1 of Dungeon Crawler Carl. Do not skip ahead, do not read summaries — the setup pays off in ways that depend entirely on not knowing what's coming. According to reader data on LitRPGTools.com, over 70% of readers who begin the series complete at least four books, which is an extraordinarily high continuation rate for any long-running LitRPG series.
+Start with Book 1 of Dungeon Crawler Carl. Do not skip ahead, do not read summaries — the setup pays off in ways that depend entirely on not knowing what's coming.
 
 For a full breakdown of available titles, reading order, and community ratings across the Dungeon Crawler Carl series, head to [LitRPGTools.com](https://litrpgtools.com) — it's the best place to track where you are in the series and what's worth picking up next.
 

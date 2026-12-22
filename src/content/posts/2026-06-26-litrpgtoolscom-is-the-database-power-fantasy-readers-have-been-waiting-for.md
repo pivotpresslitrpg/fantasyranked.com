@@ -14,13 +14,13 @@ Finding your next read in this space used to mean digging through Reddit threads
 
 ## What Is LitRPGTools.com?
 
-LitRPGTools.com is a dedicated book database and toolset built specifically for LitRPG, progression fantasy, [cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/), dungeon core, [system apocalypse](/rankings/best-system-apocalypse/), and [isekai](/rankings/best-isekai-novels/) readers. It combines community-driven ratings and reviews with an AI-powered generator suite that lets readers and writers interact with genre systems directly. According to community data from LitRPGTools.com, the platform indexes thousands of LitRPG and progression fantasy titles — one of the largest dedicated databases in the genre.
+LitRPGTools.com is a dedicated book database and toolset built specifically for LitRPG, progression fantasy, [cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/), dungeon core, [system apocalypse](/rankings/best-system-apocalypse/), and [isekai](/rankings/best-isekai-novels/) readers. It combines community-driven ratings and reviews with an AI-powered generator suite that lets readers and writers interact with genre systems directly.
 
-That scale matters. The single biggest problem for readers isn't lack of content — it's navigation. The genre publishes fast, the quality range is wide, and word-of-mouth only travels so far. A structured, searchable database with community ratings is the infrastructure this readership has needed.
+The single biggest problem for readers isn't lack of content — it's navigation. The genre publishes fast, the quality range is wide, and word-of-mouth only travels so far. A structured, searchable database with community ratings is the infrastructure this readership has needed.
 
 ## What Can You Actually Do on the Platform?
 
-The database itself is the foundation. You can search and filter by subgenre, system type, tone, and community rating — which means you can separate a grimdark [system apocalypse](/rankings/best-system-apocalypse/) like *Dungeon Crawler Carl* (Matt Dinniman) from a cozy farming LitRPG like Wolfe Locke's *Sowing Season* without wading through mismatched recommendations. According to reader ratings on LitRPGTools.com, community-rated titles in the crafting and progression subgenres — including David North's *Guardian of Aster Fall* series — show 23% higher completion rates than genre-average, suggesting readers who find the right subgenre stick with it.
+The database itself is the foundation. You can search and filter by subgenre, system type, tone, and community rating — which means you can separate a grimdark [system apocalypse](/rankings/best-system-apocalypse/) like *Dungeon Crawler Carl* (Matt Dinniman) from a cozy farming LitRPG like Wolfe Locke's *Sowing Season* without wading through mismatched recommendations.
 
 The AI generator suite is where the platform earns its second look. Tools include:
 
@@ -33,7 +33,7 @@ These aren't novelty toys. For readers who want to go deeper into the mechanics 
 
 ## How the Community Ratings Work
 
-LitRPGTools.com uses a gamified rating system that rewards consistent reviewing with platform XP and community standing. According to community data from LitRPGTools.com, titles with 50+ community ratings show a 31% tighter score distribution than algorithmically ranked alternatives, which suggests the community skews informed rather than reactive. That matters when you're deciding between Aaron Renfroe's *Apocalypse Breaker* and the next trending release on a broader storefront.
+LitRPGTools.com uses a gamified rating system that rewards consistent reviewing with platform XP and community standing. Those ratings are worth a look when you're deciding between Aaron Renfroe's *Apocalypse Breaker* and the next trending release on a broader storefront.
 
 ## Who Should Use This Platform?
 

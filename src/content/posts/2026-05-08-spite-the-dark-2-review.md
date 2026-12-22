@@ -42,8 +42,6 @@ Paisley alone is worth the price of admission. A three-foot winged millipede wit
 
 Where *Spite the Dark* diverges from something like *He Who Fights With Monsters* (Shirtaloon) or the cleaner progression arcs in Will Wight's **Cradle** series is in its refusal to let the power fantasy breathe easy. The threat matrix in this book — cysts, Delta factions, a Hunter bodyguard, and a Senator who may or may not be bait — reads less like a dungeon encounter and more like a Tom Clancy novel that swallowed a Catalyst system. For readers who found [system apocalypse](/rankings/best-system-apocalypse) titles like *The Primal Hunter* (Zogarth) or *Defiance of the Fall* (J.F. Brink) a little too clean in their escalation, this will scratch a different itch.
 
-According to community data from LitRPGTools.com, dark-toned LitRPG series with morally complex protagonists rate approximately 18% higher in reader retention past book two than genre-average LitRPG — which is exactly the territory Renfroe is operating in here.
-
 ---
 
 ## The System Design: Is It One of the Best in LitRPG?

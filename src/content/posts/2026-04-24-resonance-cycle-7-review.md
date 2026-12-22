@@ -22,7 +22,7 @@ The Resonance Cycle sits in a relatively rare space within the best LitRPG books
 
 That's not a character sheet. That's a thesis statement about how far this series has come.
 
-Based on our analysis of progression fantasy series that reach seven or more installments, fewer than 15% maintain consistent power-scaling logic without either inflating stats meaninglessly or abandoning the system mechanics that defined early books. The Resonance Cycle is in that minority.
+By a seventh installment, it is easy for a progression series to inflate stats meaninglessly or abandon the system mechanics that defined its early books. The Resonance Cycle does neither.
 
 ---
 
@@ -44,7 +44,7 @@ The resulting entity — **Halcyrion**, marble-white and fifteen feet of divine-
 
 ### The World Has Real Gravity
 
-The dead planet of Ako functions as more than a set piece. Renfroe uses the environment — stripped of mana, desecrated, the ruins of a civilization consumed by the Border Guard — to make the stakes of the broader conflict tangible. According to reader ratings tracked on [LitRPGTools.com](https://litrpgtools.com), world-building consistency is among the top three factors readers cite when rating late-series progression fantasy volumes. *Ignite the Dark* earns marks here: Ako's desolation is not backdrop, it's argument.
+The dead planet of Ako functions as more than a set piece. Renfroe uses the environment — stripped of mana, desecrated, the ruins of a civilization consumed by the Border Guard — to make the stakes of the broader conflict tangible. *Ignite the Dark* earns marks here: Ako's desolation is not backdrop, it's argument.
 
 The moment Halcyrion reaches out and lets Ty feel the scale of the Temporal Well through their shared divine senses — a mote of light in an ocean of darkness, and something enormous, aware, moving at the edge of perception — is the kind of passage that makes a series feel like it has been building to something real.
 

@@ -24,17 +24,15 @@ His recurring themes center on self-improvement, problem-solving under constrain
 
 **Start with Divine Dungeon if you love dungeon core fantasy. Start with Completionist Chronicles if you want a classic LitRPG protagonist arc.**
 
-Here's a ranked entry-point guide, based on community ratings at [LitRPGTools.com](https://litrpgtools.com):
+Here's a ranked entry-point guide:
 
-1. **The Completionist Chronicles** — Joe, a healer who discovers he can level skills to completion for massive bonus rewards, is one of Krout's most entertaining creations. This is the recommended starting point for most new readers. The series has a 15% higher average community rating than the broader LitRPG genre average, according to reader data on LitRPGTools.com.
+1. **The Completionist Chronicles** — Joe, a healer who discovers he can level skills to completion for massive bonus rewards, is one of Krout's most entertaining creations. This is the recommended starting point for most new readers.
 2. **Divine Dungeon** — Krout's debut series, following a dungeon core named Kantor as he evolves and grows. This essentially helped popularize dungeon core as a subgenre in English LitRPG. If you've already burned through everything from authors like [David North's Guardian of Aster Fall](https://litrpgtools.com) or enjoyed dungeon-building fantasy generally, this is required reading.
 3. **Artifact Seeker** — A newer series that shows Krout continuing to experiment within the genre, with a fresh take on system-driven exploration and item crafting.
 
 ## How Does Dakota Krout Compare to Other LitRPG Authors?
 
 Krout occupies a distinct tonal lane in the genre. He's warmer and more comedic than the brutal escalation of [Dungeon Crawler Carl](/rankings/best-system-apocalypse), and more system-focused than the internal martial philosophy of [Cradle](/rankings/top-power-fantasy-books). Readers who enjoy the competence-porn satisfaction of He Who Fights With Monsters (Shirtaloon) will find a lot to love here — both authors understand that watching a character *figure something out* is just as exciting as watching them win a fight.
-
-According to community data from LitRPGTools.com, the Completionist Chronicles appears in over 40% of "recommend me my first LitRPG" reading lists submitted by genre veterans. That's not an accident.
 
 ## Why Dakota Krout Still Matters in 2026
 

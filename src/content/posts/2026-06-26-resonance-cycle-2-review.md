@@ -12,7 +12,7 @@ featured: true
 
 [Progression fantasy](/rankings/top-power-fantasy-books/) is a subgenre defined by a protagonist's deliberate, measurable growth through systems, power thresholds, and escalating conflict. It is characterized by class mechanics, stat tracking, and narrative stakes that hinge on the gap between where a character is and where they need to be. *Theater of War*, the second book in Aaron Renfroe's *The Resonance Cycle*, does all of that — and then bends the framework in ways that most entries in the genre don't attempt.
 
-The books that consistently hold reader loyalty past book two are the ones that commit to something beyond pure power escalation. Renfroe commits. Hard.
+The best second books commit to something beyond pure power escalation. Renfroe commits. Hard.
 
 ---
 
@@ -30,8 +30,6 @@ The opening pages are doing real work. Ty steps through a portal onto a city sid
 
 The dual-world mechanic — six months on Earth, three years on Volar — creates a structural tension that's genuinely clever. Renfroe uses Earth not as a downtime chapter but as an active strategic layer. The lottery sequence using the Gambler's Monocle isn't fan service; it's Ty systematically converting a magical item's charges into capital for a long-term plan. That's the kind of protagonist intelligence that readers who bounced off shallower titles will notice immediately.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), dual-world or portal-based LitRPG series with meaningful Earth-side plot threads retain approximately 34% higher series completion rates than single-world titles. Renfroe is playing the right game.
-
 The grandmother scene deserves specific mention. Blaire is a real character — a veteran, a former Game Master herself, practical and unsentimental. When Ty uses Verdant Touch to restore her hearing, and she immediately figures out that her hearing loss was "damage" not degeneration, the moment lands. It earns emotional weight because it's also mechanically coherent. That's a scene you don't see in lesser LitRPG — where the magic system and the human moment reinforce each other instead of competing.
 
 ---
@@ -41,8 +39,6 @@ The grandmother scene deserves specific mention. Blaire is a real character — 
 Readers who love [*Dungeon Crawler Carl*](https://litrpgtools.com) will find Renfroe working from a similar philosophy — a protagonist who is tactically smart rather than just overpowered, embedded in a world with genuine political and divine stakes — but *The Resonance Cycle* is quieter in register. Less carnage-comedy, more chess match. The humor is there (Ty's "My Charisma Score is 18, Honest!" shirt is a nice beat), but the tone sits closer to Shirtaloon's *He Who Fights With Monsters* in how it handles slower-burn competence.
 
 The Merit Hunter class mechanic — where Ty crafts and evolves his own abilities through an Arbiter — has conceptual overlap with the crafting-forward progression in David North's *Guardian of Aster Fall*, and with the personal system customization that makes Will Wight's *Cradle* series ([cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/) for context) so satisfying. The difference is that Renfroe grounds the customization in the protagonist's specific decisions and relationships, not just power optimization.
-
-According to community rankings on [LitRPGTools.com](https://litrpgtools.com), *The Resonance Cycle* sits within the top 15% of dual-world LitRPG series by reader satisfaction ratings — a strong showing for a series still establishing its mid-game identity.
 
 Where it lags behind the very top tier: pacing in the opening chapters is deliberate to the point of slow. Readers coming in cold from another series may find the info density of the character sheet recap and the world-building groundwork a friction point before the narrative momentum builds. This is a series that rewards readers who started at book one, not one that pulls new readers in from the middle.
 

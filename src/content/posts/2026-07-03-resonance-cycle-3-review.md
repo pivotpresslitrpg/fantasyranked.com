@@ -20,7 +20,7 @@ A strong arc finale closes established plot threads while opening the next chapt
 
 *The Resonance Cycle* is a system-driven progression fantasy series following Ty Monroe, a scion chosen by the gods to represent humanity in an escalating divine conflict. The series blends portal fantasy, soul-hosting mechanics, druid-adjacent power systems, and a fully realized stat sheet into something that reads closer to Will Wight's *Cradle* in tonal ambition than the chaotic humor of *Dungeon Crawler Carl* — though Renfroe shares Dinniman's instinct for grounding cosmic stakes in personal, human moments.
 
-According to reader data on [LitRPGTools.com](https://litrpgtools.com), multi-arc LitRPG series that commit to complete-story structures outperform episodic equivalents by approximately 22% in long-term reader retention. Renfroe's stated design philosophy — "tell a complete story" — maps directly onto that pattern. *Past's Price* ends the first arc deliberately, not as a cliffhanger cash-out but as a structural chapter close.
+Renfroe's stated design philosophy — "tell a complete story" — shows here. *Past's Price* ends the first arc deliberately, not as a cliffhanger cash-out but as a structural chapter close.
 
 ---
 
@@ -36,7 +36,7 @@ This is the kind of scene that readers in the *He Who Fights With Monsters* comm
 
 Renfroe keeps Ty's character sheet front-loaded and accessible. Strength 19, Spirit 10, the Alunite gauntlets, the Krav Maga mastery, the Verdant Touch — these aren't decorative numbers. The werewolf fight in the backyard demonstrates this immediately. When Ty's Celestial magic underperforms against the War/Monster hybrid creatures, the reader feels the tactical recalculation happen in real time. He pivots to mechanical Krav Maga joint-breaking, not because the stat sheet says to, but because the character *knows* how to fight without magic. That integration of martial skill and system mechanics is something J.F. Brink (*Defiance of the Fall*) does well at a larger scale, and Renfroe is operating in the same spirit.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), readers rate combat systems highest when protagonist decisions are visibly constrained by established rules — *Past's Price* clears that bar from its first action sequence.
+Combat systems work best when protagonist decisions are visibly constrained by established rules — *Past's Price* clears that bar from its first action sequence.
 
 ### The World Has Genuine Theological Weight
 

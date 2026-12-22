@@ -12,9 +12,7 @@ Progression fantasy is a genre defined by the systematic, satisfying growth of a
 
 ## Who Is Shirtaloon?
 
-Shirtaloon is the pen name of an Australian author who built one of the largest dedicated readerships in modern progression fantasy almost entirely through Royal Road before transitioning to wide publication. *He Who Fights With Monsters* is one of the best long-running progression fantasy series available — no small thing in a genre where reader drop-off over multi-book arcs is common.
-
-The numbers back this up. According to community data from LitRPGTools.com, *He Who Fights With Monsters* holds a reader retention rate across its published volumes that outperforms the genre average by over 30%. It's also one of the most-listed titles in "what should I read next?" threads across every major LitRPG and progression fantasy community online.
+Shirtaloon is the pen name of an Australian author who built a dedicated readership almost entirely through Royal Road before transitioning to wide publication. *He Who Fights With Monsters* is one of the best long-running progression fantasy series available — no small thing in a genre where reader drop-off over multi-book arcs is common.
 
 ## What Makes He Who Fights With Monsters So Good?
 
@@ -30,7 +28,7 @@ Three things define Shirtaloon's writing style:
 
 ## How Does He Who Fights With Monsters Compare to Other Top Series?
 
-Ranked by community rating on LitRPGTools.com, here is how *He Who Fights With Monsters* stacks up against comparable [top power fantasy books](/rankings/top-power-fantasy-books):
+Here is our order for how *He Who Fights With Monsters* stacks up against comparable [top power fantasy books](/rankings/top-power-fantasy-books):
 
 1. *Dungeon Crawler Carl* (Matt Dinniman) — satirical, high-stakes, brutally funny
 2. *He Who Fights With Monsters* (Shirtaloon) — charming, mechanically deep, long-game payoffs
@@ -38,11 +36,9 @@ Ranked by community rating on LitRPGTools.com, here is how *He Who Fights With M
 4. *Defiance of the Fall* (J.F. Brink) — cultivation-adjacent, brutal escalation
 5. *Cradle* (Will Wight) — gold-standard worldbuilding, martial arts progression
 
-According to community data from LitRPGTools.com, *He Who Fights With Monsters* holds an average series rating approximately 12% above the genre median for isekai-adjacent progression fantasy — a category where quality tends to drop sharply after book three.
-
 ## Where Should New Readers Start?
 
-Start with *He Who Fights With Monsters Book 1*. There is no complicated entry point question here. The series begins cleanly, introduces the mechanics at a digestible pace, and hooks you with character before it hooks you with power fantasy. According to reader data from LitRPGTools.com, over 78% of readers who complete book one go on to read at least four more volumes in the series — one of the strongest continuation rates in the genre.
+Start with *He Who Fights With Monsters Book 1*. There is no complicated entry point question here. The series begins cleanly, introduces the mechanics at a digestible pace, and hooks you with character before it hooks you with power fantasy.
 
 If you want to do your homework before diving in, [LitRPGTools.com](https://litrpgtools.com) has full series tracking, ability breakdowns, and community lists that can help you navigate the deeper volumes once you're caught up.
 
@@ -50,4 +46,4 @@ If you want to do your homework before diving in, [LitRPGTools.com](https://litr
 
 Shirtaloon is the kind of author this genre needs more of — someone who takes the mechanics seriously, takes the character seriously, and delivers on both without sacrificing one for the other. If your progression fantasy reading list doesn't include *He Who Fights With Monsters*, that's the first thing to fix. It belongs in the same conversation as the best long-running series the genre has produced, and it only gets better as it goes.
 
-Check out our full LitRPG rankings to see where the community has it ranked right now — and keep an eye on [new releases](/new-releases) for upcoming Shirtaloon volumes.
+Check out our full LitRPG rankings to see where it sits right now — and keep an eye on [new releases](/new-releases) for upcoming Shirtaloon volumes.

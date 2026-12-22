@@ -20,13 +20,11 @@ In a true LitRPG, stat notifications are structural. You'll see something like *
 
 Progression fantasy drops the HUD but keeps the hunger. Will Wight's *Cradle* series is the gold standard here: there are ranks, there is power, there is a clearly defined ceiling that the protagonist is constantly climbing toward — but you'll never see a pop-up box. Cultivation fiction like *Cradle* or David North's *River of Fate* sits squarely in progression territory, trading stat screens for spiritual refinement and ranked breakthroughs.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), progression fantasy titles without visible game mechanics account for roughly 38% of the top-rated books in combined LitRPG/progression reader communities — a sign that audiences have grown comfortable moving between both modes.
-
 ## Who Is Each Subgenre For?
 
 LitRPG tends to attract readers who come from gaming backgrounds — people who understand min-maxing, enjoy skill tree optimization, and feel satisfied when a character's build choices have visible payoff. If you've ever theory-crafted a D&D character or spent an hour in a CRPG stat screen, LitRPG was designed with your brain in mind.
 
-Progression fantasy casts a wider net. It pulls in readers from epic fantasy, [isekai](/rankings/best-isekai-novels), and martial arts fiction who want the satisfaction of watching someone go from zero to unstoppable — without needing the game layer to justify it. According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), progression fantasy titles consistently rate 12–15% higher among readers who describe themselves as "lapsed gamers" compared to active tabletop or video game players.
+Progression fantasy casts a wider net. It pulls in readers from epic fantasy, [isekai](/rankings/best-isekai-novels), and martial arts fiction who want the satisfaction of watching someone go from zero to unstoppable — without needing the game layer to justify it.
 
 The overlap is real, though. Many of the best books blur the boundary intentionally. *Dungeon Crawler Carl* by Matt Dinniman has the stat screens of a LitRPG but reads like a dark comedy noir — the system is present, but the voice is everything.
 
@@ -36,7 +34,7 @@ Here are eight titles worth starting with, ranked by their usefulness as entry p
 
 1. **Dungeon Crawler Carl** (Matt Dinniman) — The genre's most viral title for good reason. Sharp writing, a brutal [system apocalypse](/rankings/best-system-apocalypse) premise, and a protagonist whose voice carries you through even the densest stat sections. Start here if you're new to everything.
 
-2. **He Who Fights With Monsters** (Jason Cheyne) — A friendlier, more classically structured LitRPG. The protagonist's power growth is steady and deeply satisfying, and the humor keeps it accessible. One of the most recommended entry points in the community.
+2. **He Who Fights With Monsters** (Jason Cheyne) — A friendlier, more classically structured LitRPG. The protagonist's power growth is steady and deeply satisfying, and the humor keeps it accessible. An easy entry point to recommend.
 
 3. **Cradle Series** (Will Wight) — The defining progression fantasy for Western audiences. No game mechanics, pure power scaling. If cultivation-style growth appeals to you, *Unsouled* is your starting line.
 
@@ -54,4 +52,4 @@ Here are eight titles worth starting with, ranked by their usefulness as entry p
 
 LitRPG and progression fantasy are neighbors, not twins. One gives you the game. The other gives you the climb. The best titles in both categories understand that the numbers and the ranks are just scaffolding — what readers actually want is the feeling of becoming something more.
 
-If you're still not sure which side of the line you're on, start with *Dungeon Crawler Carl* and *Cradle*. One of them will click harder, and that tells you everything you need to know about where to go next. Browse our [top power fantasy rankings](/rankings/top-power-fantasy-books) to keep building your list from there.
+If you're still not sure which side of the line you're on, start with *Dungeon Crawler Carl* and *Cradle*. One of them will click harder, and that tells you everything you need to know about where to go next. Browse our [top power fantasy rankings](/rankings/top-power-fantasy-books) to keep building your list from there. You can also search for titles on [LitRPGTools.com](https://litrpgtools.com).

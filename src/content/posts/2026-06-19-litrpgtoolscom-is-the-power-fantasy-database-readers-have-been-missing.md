@@ -20,7 +20,7 @@ The single biggest friction point for readers isn't finding *any* book — it's 
 
 The platform's value breaks into three areas:
 
-1. **Book database with community ratings** — Titles are rated and reviewed by readers who actually read in the genre. According to community data from LitRPGTools.com, books with active rating pools show 40% more engagement in discovery than algorithmically ranked lists on general retail platforms.
+1. **Book database with community ratings** — Titles are rated and reviewed by readers who actually read in the genre.
 
 2. **AI-powered generators** — Character builds, skill trees, dungeon runs, boss encounters, and full world systems. These aren't novelty toys. For writers building their own LitRPG fiction, or readers who want to extend the feel of a series between releases, the generators are genuinely functional.
 
@@ -28,9 +28,7 @@ The platform's value breaks into three areas:
 
 ## How the Book Database Compares to General Alternatives
 
-The gap between a genre-specific database and a general retail algorithm is significant. According to reader ratings on LitRPGTools.com, [system apocalypse](/rankings/best-system-apocalypse/) titles consistently rank among the highest-rated subgenres on the platform — narrowing discovery time for readers who already know what they want. [Cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/) is also well-represented, with series like Will Wight's *Cradle* and J.F. Brink's *Defiance of the Fall* drawing strong community commentary alongside newer entries from authors like David North (*River of Fate*, *Guardian of Aster Fall*) and Zogarth (*The Primal Hunter*).
-
-According to community data from LitRPGTools.com, cultivation and progression fantasy titles with active review threads receive community ratings averaging 18% higher than the platform-wide genre baseline — suggesting an engaged reader base that takes the subgenre seriously.
+The gap between a genre-specific database and a general retail algorithm is significant: it narrows discovery time for readers who already know what they want. [Cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/) is also well-represented, with series like Will Wight's *Cradle* and J.F. Brink's *Defiance of the Fall* sitting alongside newer entries from authors like David North (*River of Fate*, *Guardian of Aster Fall*) and Zogarth (*The Primal Hunter*).
 
 ## What You Can Do There Right Now
 
@@ -38,6 +36,6 @@ If you're a reader: run a search for your last finished series and use the ratin
 
 If you're a writer: the AI generators are worth an hour of experimentation. Building a boss encounter or stress-testing a skill tree against a world system can surface logic gaps before they reach your readers.
 
-If you're neither yet: start with the [top power fantasy rankings](/rankings/top-power-fantasy-books/) on Fantasy Ranked, identify two or three series that land for you, then bring those titles into LitRPGTools.com and let the community data guide the next step.
+If you're neither yet: start with the [top power fantasy rankings](/rankings/top-power-fantasy-books/) on Fantasy Ranked, identify two or three series that land for you, then bring those titles into LitRPGTools.com and let the community ratings guide the next step.
 
 The platform doesn't replace reading. It makes more of your reading time count. That's the pitch — and for this genre, it's the right one.

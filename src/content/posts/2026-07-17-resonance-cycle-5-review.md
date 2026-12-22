@@ -30,7 +30,7 @@ Yes — and it works because Renfroe understands what book five actually needs t
 
 That last detail, surfaced in a tense exchange with dragon princess Signy, is genuinely chilling. Signy's pointed observation — what stops miscreated from simply accumulating divine aspects indefinitely, given they have no souls — lands like a real tactical revelation. It's the kind of worldbuilding-through-dialogue that readers of *Will Wight's Cradle* series will recognize: information delivered as combat theory, not lore dump.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), series that maintain reader engagement past book four average significantly higher completion rates when the antagonist's plan is revealed to be *smarter* than the protagonist anticipated. Renfroe does exactly this. Aisling isn't just powerful — she's planning three moves ahead, and Ty knows it.
+A late-series antagonist lands best when the plan turns out to be *smarter* than the protagonist anticipated. Renfroe does exactly this. Aisling isn't just powerful — she's planning three moves ahead, and Ty knows it.
 
 ## Ty Monroe's Character Sheet: A Masterclass in Build Complexity
 
@@ -49,8 +49,6 @@ Three specific strengths stand out:
 2. **Supporting cast with tactical relevance.** Uneth, Omendine, Clarion, Cleozun, Signy, and Aquamarine aren't set dressing. The opening war council gives each character a perspective, a competence, and a narrative function. Signy in particular — imperious, feral, and sharper than anyone in the room expects — is an immediate standout. When she casually apologizes for overstepping in Ty's Domain and her own guards look stunned, that's efficient, memorable characterization.
 
 3. **Earned comedy.** The exchange where Ty tells Signy she'll need to take him to dinner before he discusses family business — and her executor nearly draws a weapon — is the kind of beat that separates authors who understand pacing from authors who just write action sequences. Renfroe's tabletop GM background (acknowledged in the dedication) is visible throughout in his sense of scene rhythm.
-
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), series that blend tactical complexity with character-driven humor rank in the top 12% for long-term reader retention. *The Resonance Cycle* earns that placement.
 
 ## How Torn Shroud Compares to Top Titles in the Genre
 

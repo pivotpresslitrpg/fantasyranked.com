@@ -30,7 +30,7 @@ Harvey is not the kind of protagonist who shows up often in the [top power fanta
 
 The scene at the well — Mr. Noritch reading aloud from his notepad, two months of donated rations itemized in careful handwriting while Harvey mouths the word "month" like it's new to him — is the kind of moment that separates character-driven LitRPG from the kind that treats protagonists as stat-delivery vehicles. Renfroe is not writing Harvey as a figure of pity. He's writing him as a person of genuine, unguarded goodness in a world that has given him very little reason to be. That's harder to pull off than it looks.
 
-According to reader ratings tracked on [LitRPGTools.com](https://LitRPGTools.com), underdog protagonist arcs with significant starting disadvantages — what the community often tags as "zero-to-hero" builds — carry engagement rates roughly 30% higher than genre-average across series completion. Harvey's character sheet, with its stacked negative templates (Havoc Plagued, Aged, Vulnerable), is almost comically disadvantaged. The hook is obvious but it works: a million XP on a body and mind like his is going to require creativity, not brute force.
+Harvey's character sheet, with its stacked negative templates (Havoc Plagued, Aged, Vulnerable), is almost comically disadvantaged. The hook is obvious but it works: a million XP on a body and mind like his is going to require creativity, not brute force.
 
 ---
 
@@ -48,7 +48,7 @@ Where *Father of Constructs* distinguishes itself from titles like David North's
 
 The system presentation in the extract is clean and well-integrated. Harvey's character sheet is introduced without fanfare and reads as genuinely informative rather than padding. The "Confluence Benefit" mechanic — where two overlapping debuffs generate an unexpected advantage — is elegant design. Wind's Whisper as an intuition-based ability that emerges from the intersection of plague and age is thematically coherent in a way that a lot of LitRPG class assignments aren't.
 
-The steampunk-adjacent worldbuilding — trains running on recycled magic, solar panels, the Librium Esoterica as a kind of ambient information overlay — is well-observed and consistent. According to community data from [LitRPGTools.com](https://LitRPGTools.com), crafting and construct-based progression systems rank among the top three most-requested underserved subgenres by active LitRPG readers. Renfroe is writing directly into that gap, and the early scaffolding suggests he knows how these mechanics need to feel earned rather than handed over.
+The steampunk-adjacent worldbuilding — trains running on recycled magic, solar panels, the Librium Esoterica as a kind of ambient information overlay — is well-observed and consistent. The early scaffolding suggests Renfroe knows how these mechanics need to feel earned rather than handed over.
 
 ---
 
@@ -56,13 +56,13 @@ The steampunk-adjacent worldbuilding — trains running on recycled magic, solar
 
 **Verdict: Strong Tier — High-Ceiling Series Debut**
 
-Three specific data points justify the placement:
+Three things justify the placement:
 
 1. The protagonist concept is genuinely differentiated — an elderly, cognitively limited janitor as the accidental chosen one is not a gimmick; it's a structural commitment with real narrative consequences.
 2. The worldbuilding irony (heroism-as-apocalypse) gives the series a conceptual foundation that can sustain multiple books without needing to escalate through raw power inflation.
 3. The emotional groundwork in the first two chapters — Harvey at the well, Mr. Noritch's quiet heartbreak, the detail of the worn brush handles — signals a writer who understands that power fantasy only works when readers care what the power costs.
 
-*Father of Constructs* sits comfortably in the upper half of new LitRPG debuts, below the established ceiling-setters but clearly above the genre median. Readers who bounced off faster-paced, combat-first series and want something with more texture should move this up their list. Readers who already enjoy Aaron Renfroe's *Apocalypse Breaker* and *The Resonance Cycle* will recognize his instinct for systems that mean something beyond the stat sheet.
+*Father of Constructs* sits comfortably in the upper half of new LitRPG debuts, below the established ceiling-setters but clearly above the middle of the pack. Readers who bounced off faster-paced, combat-first series and want something with more texture should move this up their list. Readers who already enjoy Aaron Renfroe's *Apocalypse Breaker* and *The Resonance Cycle* will recognize his instinct for systems that mean something beyond the stat sheet.
 
 This one's worth your time. Follow the series.
 

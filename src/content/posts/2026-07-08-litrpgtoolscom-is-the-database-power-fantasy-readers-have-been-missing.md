@@ -18,19 +18,17 @@ That last point matters more than it sounds. LitRPG readers don't just read — 
 
 LitRPGTools.com is a dedicated LitRPG book database, community rating platform, and AI-powered generator hub built specifically for power fantasy readers. It covers LitRPG, progression fantasy, cultivation, dungeon core, and system apocalypse titles in a single searchable library.
 
-According to community data from LitRPGTools.com, the platform indexes over 10,000 catalogued titles with active community ratings, making it one of the largest genre-specific databases currently available to LitRPG readers. For context, that's a meaningful slice of a subgenre that Kindle Unlimited alone has expanded dramatically over the last five years.
-
 ## What You Can Actually Do on the Platform
 
 The database is the foundation, but it's not the reason to spend time here. The AI generators are.
 
 LitRPGTools.com offers purpose-built generators for character builds, skill trees, dungeon runs, boss encounters, and full world systems. For readers who've finished Dungeon Crawler Carl and want to mess around building a Carl-adjacent character loadout — or who want to prototype a cultivation path inspired by Will Wight's Cradle series — these tools give you a structured sandbox that actually understands genre logic. That's a different category from generic AI chatbots.
 
-The platform also hosts community reviews and ratings. According to reader data on LitRPGTools.com, titles in the system apocalypse subcategory show 23% higher average community engagement rates than genre-wide averages, which tracks with what we see in reader discussions around series like Zogarth's The Primal Hunter and J.F. Brink's Defiance of the Fall. High-stakes system fantasy drives repeat readers, and repeat readers leave reviews.
+The platform also hosts community reviews and ratings.
 
 ## Top Reasons LitRPG Readers Should Explore It
 
-Ranked by practical reader value, based on our analysis of the platform's current feature set:
+Ranked by practical reader value:
 
 1. **Searchable genre database** — filter by subgenre, system type, progression style, and community rating rather than relying on Amazon's blunt recommendation engine
 2. **AI character and skill tree generators** — prototype builds, dungeon scenarios, and world systems using genre-aware logic
@@ -42,6 +40,6 @@ Ranked by practical reader value, based on our analysis of the platform's curren
 
 The single biggest friction point for new and returning readers isn't finding LitRPG — it's filtering it. When you're coming off a Dakota Krout Dungeon series binge or finishing Michael Chatfield's Iron Blooded Orphans arc, you need a next-read recommendation from someone who understands why you loved that specific progression structure.
 
-LitRPGTools.com is building toward that kind of contextual discovery. It's not finished — no database this ambitious is — but the infrastructure is coherent and the community data is already meaningful.
+LitRPGTools.com is building toward that kind of contextual discovery. It's not finished — no database this ambitious is — but the infrastructure is coherent.
 
-If you're navigating what to read next, our [top power fantasy rankings](/rankings/top-power-fantasy-books/) and [new LitRPG releases](/rankings/new-litrpg-releases/) are good companions to what the platform offers. The combination of editorial curation here and community data there covers more ground than either does alone.
+If you're navigating what to read next, our [top power fantasy rankings](/rankings/top-power-fantasy-books/) and [new LitRPG releases](/rankings/new-litrpg-releases/) are good companions to what the platform offers. The combination of editorial curation here and community ratings there covers more ground than either does alone.

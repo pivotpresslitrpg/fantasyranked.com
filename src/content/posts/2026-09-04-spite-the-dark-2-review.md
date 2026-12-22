@@ -50,7 +50,7 @@ She is also genuinely useful in ways that reshape the mission rather than just e
 
 ## How Does Shadow in Madness Compare to Other LitRPG Series?
 
-For readers building out a [best isekai novels](/rankings/best-isekai-novels/) reading list or looking for [new LitRPG releases](/rankings/new-litrpg-releases/) that go somewhere darker than the genre average, *Spite the Dark* belongs in the conversation alongside titles like *The Land* by Aleron Kong for its world-depth ambition, and *Primal Hunter* by Zogarth for its willingness to let a protagonist operate in morally grey territory without softening the edges.
+For readers building out a [best isekai novels](/rankings/best-isekai-novels/) reading list or looking for [new LitRPG releases](/rankings/new-litrpg-releases/) that go somewhere darker than usual for the genre, *Spite the Dark* belongs in the conversation alongside titles like *The Land* by Aleron Kong for its world-depth ambition, and *Primal Hunter* by Zogarth for its willingness to let a protagonist operate in morally grey territory without softening the edges.
 
 The tone is closer to *The Completionist Chronicles* in its earnestness about system rules, but the content is darker — the opening chapter involves a senator's killing floor, multiple body bags, and a locked attic lined in plastic. Renfroe is not writing comfort fantasy. He is writing about a man who has accepted that he is a tool, and is trying to remain a person anyway.
 

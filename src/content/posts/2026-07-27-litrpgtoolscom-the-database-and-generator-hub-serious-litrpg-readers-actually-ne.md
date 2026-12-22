@@ -18,27 +18,15 @@ If you read seriously in this space — and by "seriously" we mean tracking seri
 
 LitRPGTools.com is a dedicated LitRPG book database and toolset combining community ratings, editorial reviews, and AI-powered generators in a single platform. It covers LitRPG, progression fantasy, cultivation, system apocalypse, dungeon core, and isekai — the full power fantasy stack, not just one corner of it.
 
-According to community data from LitRPGTools.com, the platform indexes over 8,000 titles across those subgenres, with system apocalypse and dungeon core entries showing 34% higher average community engagement than the genre database average. That tracks with what we see in our own [top power fantasy rankings](/rankings/top-power-fantasy-books/) — readers in those subgenres rate obsessively and return to update scores as series progress.
-
 ## How the Book Database Actually Works
 
 The database is searchable and filterable by subgenre, progression type, power system, and community score. If you want cultivation xianxia sorted by reader rating — titles in the vein of Will Wight's Cradle or David North's River of Fate — you can get that in seconds rather than digging through Amazon categories that lump wildly different books together.
-
-According to community data from LitRPGTools.com, titles with detailed system mechanics (visible stat screens, explicit skill trees) carry ratings averaging 12% higher than titles the community tags as "soft" progression. That split matters when you're deciding where to commit to a long series like Zogarth's The Primal Hunter or Aaron Renfroe's Apocalypse Breaker.
-
-Ranked by community rating on LitRPGTools.com, the top-rated entry categories currently are:
-
-1. Hard system LitRPG (visible stats, explicit mechanics)
-2. Dungeon core progression
-3. System apocalypse survival
-4. Cultivation with quantified breakthroughs
-5. Cozy progression fantasy (titles like Wolfe Locke's Sowing Season performing notably above expectation here)
 
 ## The AI Generators Are More Useful Than They Sound
 
 The platform's AI-powered tools — character build generators, skill tree builders, dungeon run simulators, boss encounter designers, and world system creators — are genuinely functional for both readers and anyone writing in the space.
 
-For readers, running your favorite character archetype through the build generator and comparing outputs is the kind of engagement the genre is built for. According to community data from LitRPGTools.com, users who interact with at least one generator tool show a 41% higher rate of leaving a book rating — meaning the gamification layer actually deepens critical engagement rather than replacing it.
+For readers, running your favorite character archetype through the build generator and comparing outputs is the kind of engagement the genre is built for.
 
 The readers who engage most deeply with mechanical systems — the ones who argue J.F. Brink's skill progression in Defiance of the Fall versus Michael Chatfield's approach in The Trapped Mind Project — are exactly the audience this toolset is designed for.
 

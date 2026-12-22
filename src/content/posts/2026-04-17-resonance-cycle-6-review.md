@@ -28,7 +28,7 @@ By the time *Knight Unleashed* opens, Ty is chained to a bench in a prison cell 
 
 **Yes — and specifically in the areas that matter most to long-term series readers.**
 
-Book 6 entries in LitRPG series face a specific structural challenge: they must reward invested readers without becoming inaccessible to anyone arriving mid-series. *Knight Unleashed* threads this better than most. The opening character sheet alone — tracking Ty's skills, merits, fractal charges, and equipment across a dozen categories — signals the kind of mechanical density that top-ranked LitRPG readers actively seek out.
+Book 6 entries in LitRPG series face a specific structural challenge: they must reward invested readers without becoming inaccessible to anyone arriving mid-series. *Knight Unleashed* threads this better than most. The opening character sheet alone — tracking Ty's skills, merits, fractal charges, and equipment across a dozen categories — signals serious mechanical density.
 
 Comparable titles come to mind immediately. **Dungeon Crawler Carl** (Matt Dinniman) uses a similar formula of protagonist-in-a-cage escalating to terrifying competence, and Renfroe matches that energy beat for beat in the prison escape sequence. Where Carl gets comedy and chaos, Ty gets something colder — three sentences from his goddess, and then he's simply *unleashed*. The prose doesn't over-explain it. The character sheet notification reads: *You have adapted to Law's restraints. You are unbound.* That's it. That restraint is effective.
 
@@ -42,7 +42,7 @@ The divine politics interlude that opens the book also punches above its weight.
 
 1. **The power reveal is mechanical and visceral simultaneously.** When Ty's rib tears through his torso — now white with golden veins, Living Essence after absorbing enough Wild — and he uses it to absorb a divine-tier artifact, it lands as both a system notification and a genuinely unsettling physical moment. That dual register is hard to write. Most [progression fantasy recommendations](/rankings/top-power-fantasy-books) nail one or the other. Renfroe gets both.
 
-2. **The antagonist side has actual texture.** Hadarken forcing the Vat Master Ormwell to activate a domain-breaking artifact — threatening his life as casual coercion — gives the opposition genuine menace without making the villain cartoonish. According to community data from LitRPGTools.com, readers consistently rate series higher when antagonist motivations feel structurally coherent rather than convenient. Hadarken qualifies.
+2. **The antagonist side has actual texture.** Hadarken forcing the Vat Master Ormwell to activate a domain-breaking artifact — threatening his life as casual coercion — gives the opposition genuine menace without making the villain cartoonish. Antagonist motivations that feel structurally coherent rather than convenient make a series better, and Hadarken qualifies.
 
 3. **The pacing uses the system to control tension.** Every ability notification in the escape sequence arrives at the right moment — not to pause the action, but to punctuate it. The *Boon of Gravity* and *Telekinesis* notifications arrive as Ty is already mid-action, so the system readout functions like a tactical overlay rather than a tutorial. This is closer to how **J.F. Brink's Defiance of the Fall** handles ability reveals than the more expository approach common in earlier-era LitRPG.
 
@@ -50,7 +50,7 @@ The divine politics interlude that opens the book also punches above its weight.
 
 ## Where Does The Resonance Cycle Fit in the Broader Genre Landscape?
 
-The Resonance Cycle sits in the upper tier of multi-book LitRPG series that have successfully built toward a Book 6. According to reader ratings tracked on LitRPGTools.com, series that maintain mechanical coherence across six entries while escalating stakes show approximately 40% higher series-completion rates than the genre average — and Renfroe's series architecture justifies that loyalty.
+The Resonance Cycle sits in the upper tier of multi-book LitRPG series that have successfully built toward a Book 6. Renfroe's series architecture justifies a reader's loyalty.
 
 It doesn't have the viral accessibility of **He Who Fights With Monsters** (Shirtaloon) or the cozy entry-point of Wolfe Locke's farming and tavern-keeper progressions. This is a dense, committed series for readers who want their power fantasy to carry six books of accumulated consequence. If you're looking for something with similar divine-faction complexity and a protagonist shaped by institutional constraint, **David North's Guardian of Aster Fall** and **River of Fate** are worth cross-referencing — both handle the intersection of systemic progression and world-level stakes with comparable seriousness.
 

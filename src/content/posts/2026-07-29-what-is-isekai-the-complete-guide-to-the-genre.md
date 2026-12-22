@@ -1,6 +1,6 @@
 ---
 title: "What Is Isekai? The Complete Guide to the Genre"
-description: "Isekai is one of the most popular sub-genres in power fantasy. Here's what defines it, what makes it addictive, and how to find your next read."
+description: "Isekai is a classic sub-genre of power fantasy. Here's what defines it, what makes it addictive, and how to find your next read."
 date: "2026-07-29"
 type: "genre_explainer"
 author: "Fantasy Ranked Editorial"
@@ -49,9 +49,9 @@ Not all isekai stories look the same. The sub-genre has developed recognizable f
 
 ## A Note on Gateway Books
 
-Our verified database currently contains one isekai title with enough metadata to discuss confidently for new readers: **Isekai Emperor 2: A Light-Hearted LitRPG Base-Building Adventure** by Adam Lance and Michael Dalton.
+One isekai title we can point new readers to is **Isekai Emperor 2: A Light-Hearted LitRPG Base-Building Adventure** by Adam Lance and Michael Dalton.
 
-One important caveat worth flagging honestly: the title contains "2," which suggests it may not be the first book in the series. Our database tags it at series position 1, but that internal ambiguity is real. Before picking this up as your entry point, we'd recommend confirming the reading order directly — check the authors' pages or the series listing on your preferred retailer.
+One important caveat worth flagging honestly: the title contains "2," which suggests it may not be the first book in the series. It is also listed at series position 1, so the ambiguity is real. Before picking this up as your entry point, we'd recommend confirming the reading order directly — check the authors' pages or the series listing on your preferred retailer.
 
 What the description does make clear is the tone and structure: light-hearted, LitRPG-integrated, base-building focused, and set in a world populated with elves, trolls, and a wide variety of fantasy races. If that combination sounds appealing — progression mechanics layered over the satisfying loop of building something in a new world — this series is worth investigating.
 

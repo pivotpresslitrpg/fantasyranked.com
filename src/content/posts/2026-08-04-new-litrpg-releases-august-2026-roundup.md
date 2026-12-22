@@ -22,12 +22,12 @@ The August 2026 slate rewards readers across a wide range of subgenre preference
 
 **Respawn as a Groundskeeper 2** by Matt Kade continues the academy-adjacent series with its second installment, also landing August 2nd. The "groundskeeper" framing within a LitRPG academy setting is an unusual class-and-role angle — most academy stories center the students, not the staff — and that inversion has clearly earned a sequel. Readers who caught Book 1 know what they are getting; newcomers should start at the beginning.
 
-**Cul-de-sac Carnage: A LitRPG Adventure (Discount Dan's Backroom Bargains)** by James Hunter published June 28th and is still generating conversation heading into August. The description makes the appeal obvious: Dan is brokering trade deals with dungeon factions, converting relics into what the book itself calls "magical war crimes," and pushing through a brutal dungeon floor — all while managing a store. Hunter's Discount Dan series runs on a very specific comedic-meets-brutal energy, and this entry escalates both sides of that equation.
+**Cul-de-sac Carnage: A LitRPG Adventure (Discount Dan's Backroom Bargains)** by James Hunter published June 28th and is still worth talking about heading into August. The description makes the appeal obvious: Dan is brokering trade deals with dungeon factions, converting relics into what the book itself calls "magical war crimes," and pushing through a brutal dungeon floor — all while managing a store. Hunter's Discount Dan series runs on a very specific comedic-meets-brutal energy, and this entry escalates both sides of that equation.
 
 ## Where to Track More August 2026 LitRPG
 
-These five titles represent the sharpest picks from a genuinely busy release window, but the full picture is larger. [LitRPGTools.com](https://litrpgtools.com) is one of the most comprehensive resources for tracking new releases, author backlists, and series order across the entire LitRPG and progression fantasy space — worth bookmarking if you are not already using it.
+These five titles represent the sharpest picks from a genuinely busy release window, but the full picture is larger. [LitRPGTools.com](https://litrpgtools.com) is a useful resource for tracking new releases, author backlists, and series order across the entire LitRPG and progression fantasy space — worth bookmarking if you are not already using it.
 
-For ongoing rankings and deeper coverage, our [new LitRPG releases](/rankings/new-litrpg-releases/) page stays current as the month develops, and the broader [power fantasy rankings](/rankings/top-power-fantasy-books/) are a reliable guide for what the community rates highest across the full genre landscape.
+For ongoing rankings and deeper coverage, our [new LitRPG releases](/rankings/new-litrpg-releases/) page stays current as the month develops, and the broader [power fantasy rankings](/rankings/top-power-fantasy-books/) cover the full genre landscape.
 
-New to the genre or building a reading list? Browse the full [rankings](/rankings/) and let the scores do the navigation work. August is off to a strong start — don't sleep on it.
+New to the genre or building a reading list? Browse the full [rankings](/rankings/) and let the lists do the navigation work. August is off to a strong start — don't sleep on it.
