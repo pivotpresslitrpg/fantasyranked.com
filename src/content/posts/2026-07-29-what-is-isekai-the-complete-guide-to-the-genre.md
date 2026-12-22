@@ -1,6 +1,6 @@
 ---
 title: "What Is Isekai? The Complete Guide to the Genre"
-description: "Isekai is one of the most popular sub-genres in power fantasy. Here's what defines it, what makes it addictive, and how to find your next read."
+description: "Isekai is a classic sub-genre of power fantasy. Here's what defines it, what makes it addictive, and how to find your next read."
 date: "2026-07-29"
 type: "genre_explainer"
 author: "Fantasy Ranked Editorial"

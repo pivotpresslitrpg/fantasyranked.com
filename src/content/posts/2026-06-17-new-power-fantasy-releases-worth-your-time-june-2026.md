@@ -26,6 +26,6 @@ Not every reader wants an apocalypse. **Gladesbale Grove 3** by Edwin M. Griffit
 
 ## Also Worth Noting
 
-**Totem Carver** by Patricia Jones blends LitRPG crafting mechanics with cultivation and dungeon diving into a hybrid that reads like a love letter to the genre's most mechanically inventive corners. Early signals are positive. It's the kind of debut that fans of Aaron Renfroe's *Father of Constructs* or David North's *Guardian of Aster Fall* will recognize immediately — progression through creation and mastery rather than pure combat.
+**Totem Carver** by Patricia Jones blends LitRPG crafting mechanics with cultivation and dungeon diving into a hybrid that reads like a love letter to the genre's most mechanically inventive corners. It's the kind of debut that fans of Aaron Renfroe's *Father of Constructs* or David North's *Guardian of Aster Fall* will recognize immediately — progression through creation and mastery rather than pure combat.
 
 The [power fantasy rankings](/rankings/top-power-fantasy-books/) are updated regularly, so if you want to track how this month's releases settle over time, that's your best reference point. You can also explore the full catalog on [LitRPGTools.com](https://litrpgtools.com).

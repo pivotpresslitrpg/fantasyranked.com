@@ -31,7 +31,7 @@ One release that deserves a mention for readers who enjoy the intersection of ta
 Our order:
 
 1. **Malware (Bastion Academy)** — J.D. Astra — the series to start with this month
-2. **Soul Caller 2** — Seth Ring — strong sophomore momentum
+2. **Soul Caller 2** — Seth Ring — a strong second entry
 3. **Dreamer's Throne 4** — Seth Ring — rewards existing fans
 4. **Bastion Academy Library Editions** — J.D. Astra — best re-entry point
 5. **Battle Mage Farmer: Tales of the Ecclesia** — Seth Ring — unique hybrid format

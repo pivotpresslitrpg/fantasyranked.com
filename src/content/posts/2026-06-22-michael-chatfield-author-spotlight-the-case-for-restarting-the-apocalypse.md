@@ -41,4 +41,4 @@ If you've worked through He Who Fights With Monsters (Shirtaloon) or Dakota Krou
 
 If you're building out your reading list beyond Chatfield, the [Fantasy Ranked power fantasy rankings](/rankings/top-power-fantasy-books/) are a strong starting point. For deeper discovery tools — series trackers, community ratings, and full author catalogs — [LitRPGTools.com](https://litrpgtools.com) remains the best single resource for navigating this genre at scale.
 
-Michael Chatfield is the kind of author where the right reader picks up book one and immediately adds the entire catalog to their queue. If the description above sounds like your kind of story, don't wait — *Restarting the Apocalypse* is a justified five stars.
+Michael Chatfield is the kind of author where the right reader picks up book one and immediately adds the entire catalog to their queue. If the description above sounds like your kind of story, don't wait — *Restarting the Apocalypse* is an easy recommendation.
