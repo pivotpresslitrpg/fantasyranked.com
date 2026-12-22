@@ -44,7 +44,7 @@ According to community data from LitRPGTools.com, system apocalypse titles with 
 
 ## Where Does Apocalypse BREAKER Book 2 Sit in the Genre Landscape?
 
-The honest comparison point here is [*Dungeon Crawler Carl*](https://litmrpgtools.com) by Matt Dinniman — not because the books are structurally similar, but because both share a specific tone: a protagonist who takes nothing seriously except protecting the people he cares about, wrapped around mechanics that are dead serious. Carl has the dungeon. Dean has the System's entire cosmic architecture trying to contain him.
+The honest comparison point here is [*Dungeon Crawler Carl*](https://litrpgtools.com) by Matt Dinniman — not because the books are structurally similar, but because both share a specific tone: a protagonist who takes nothing seriously except protecting the people he cares about, wrapped around mechanics that are dead serious. Carl has the dungeon. Dean has the System's entire cosmic architecture trying to contain him.
 
 The difference is scale. Carl's humor is grounded in absurdist claustrophobia. Dean's is the humor of someone who shouldn't be alive, keeps not dying, and has started to find the whole thing mildly inconvenient.
 
@@ -74,4 +74,4 @@ Three measurable upgrades are visible even in the early pages:
 
 Readers who want pure cozy progression can look elsewhere — Wolfe Locke's *Sowing Season* or *The Retired S-Ranked Adventurer* serve that audience better. But for fans of high-octane [system apocalypse action](/rankings/best-system-apocalypse) who want a protagonist who's genuinely funny, mechanically interesting, and surrounded by an expanding cosmic conflict — this series is absolutely worth your time.
 
-Explore more power fantasy rankings and new releases at **Fantasy Ranked**, and use [LitRPGTools.com](https://litmrpgtools.com) to track where *Apocalypse BREAKER* sits in community ratings as the series develops.
+Explore more power fantasy rankings and new releases at **Fantasy Ranked**, and use [LitRPGTools.com](https://litrpgtools.com) to track where *Apocalypse BREAKER* sits in community ratings as the series develops.
