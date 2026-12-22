@@ -12,7 +12,7 @@ featured: false
 
 The phrase “greater god” sounds like a straightforward ascent. The more unsettling possibility in *Wrath of a Greater God* is that becoming greater might mean losing something essential. Aaron Renfroe's eighth *Resonance Cycle* book gives that concern substance through an offer whose promised purification is subtractive.
 
-Power is not emotionally neutral when it can alter the person who wanted it.
+The question is whether Ty would still want that power if it changed who he was.
 
 ## What must survive the transformation?
 
@@ -36,6 +36,6 @@ Author-confirmed series connections include canonical crossovers with *Apocalyps
 
 ## Sources and scope
 
-Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle) — early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
+Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle), which are early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
 
 For wider discovery, browse [LitRPGTools](https://litrpgtools.com) and compare other books against the reading preferences described here.

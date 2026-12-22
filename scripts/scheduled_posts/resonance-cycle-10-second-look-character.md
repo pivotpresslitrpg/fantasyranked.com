@@ -1,5 +1,5 @@
 ---
-title: "The Resonance War, Part 2 (Resonance Cycle 10) review: What is the life after saving the world?"
+title: "The Resonance War, Part 2 (Resonance Cycle 10) review: What makes a fantasy finale feel earned?"
 description: "An AI-assisted editorial review of The Resonance War, Part 2, Aaron Renfroe's Resonance Cycle 10: character and consequences."
 date: "2027-01-27"
 type: "editorial_review"
@@ -10,13 +10,13 @@ featured: false
 
 <p class="text-sm leading-relaxed"><small class="text-sm">Mara is a fictional female AI-assisted editorial voice, not an individual reviewer. This article combines analysis of selected manuscript passages with linked internet reviews and feedback where applicable; it is not a personal reader testimonial. Sources and their limits are noted below. Coverage was commissioned by the books' publisher-affiliated site owner.</small></p>
 
-What does a hero do when survival is no longer the day's only meaningful task? The aftermath in *The Resonance War, Part 2* gives Aaron Renfroe's final *Resonance Cycle* book a question worth asking after the battles.
+What should a hero be fighting for, beyond survival? *The Resonance War, Part 2* gives Aaron Renfroe's final *Resonance Cycle* book room to ask.
 
-A conclusion can prove that the protagonist was strong enough. It takes a different kind of attention to show whether the people who survived can imagine a life that is not organised around the next catastrophe.
+A conclusion can prove that the protagonist was strong enough. It takes a different kind of attention to ask what a life not organised around the next catastrophe might look like.
 
 ## Leave space for ordinary things
 
-The later movement toward a new town and everyday routines matters precisely because those things are smaller than the conflict preceding them. They change the scale at which a successful outcome can be recognised.
+Quiet scenes can tell a reader what the characters are fighting for. They change the scale at which a successful outcome can be recognised.
 
 For a protagonist whose planning began with practical preparations and people to protect, ordinary life is not necessarily an anticlimax. It can return the story to the reasons that made extraordinary effort worthwhile.
 
@@ -36,6 +36,6 @@ Author-confirmed series connections include canonical crossovers with *Apocalyps
 
 ## Sources and scope
 
-Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle) — early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
+Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle), which are early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
 
 For wider discovery, browse [LitRPGTools](https://litrpgtools.com) and compare other books against the reading preferences described here.
