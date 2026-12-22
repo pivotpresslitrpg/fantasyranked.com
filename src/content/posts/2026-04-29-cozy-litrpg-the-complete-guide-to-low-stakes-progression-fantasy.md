@@ -30,7 +30,7 @@ Three markers distinguish cozy LitRPG from standard progression fantasy:
 
 ## The Best Cozy LitRPG Series to Start With
 
-Based on our analysis of 50,000+ titles tracked across the power fantasy landscape on [LitRPGTools.com](https://litrpgtools.com), the following series represent the most consistently well-rated entries in the cozy progression fantasy space:
+The following series are standout entries in the cozy progression fantasy space:
 
 ### Farming / Village Builder Track
 

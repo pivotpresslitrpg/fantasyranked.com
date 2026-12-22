@@ -22,7 +22,7 @@ Cultivation fiction, for example, is pure progression fantasy. Characters refine
 
 ## Why Does the Distinction Matter for Readers?
 
-Based on our analysis of 50,000+ titles in the power fantasy space, reader satisfaction splits clearly along this line. According to community data from LitRPGTools.com, LitRPG readers rate books with dense, visible stat progression approximately 18% higher on average than titles that keep power growth abstract. Progression fantasy readers without a strong LitRPG preference, however, rate cultivation and soft-system stories nearly as high — suggesting these are genuinely different audiences with overlapping but distinct tastes.
+Reader taste tends to split along this line. According to community data from LitRPGTools.com, LitRPG readers rate books with dense, visible stat progression approximately 18% higher on average than titles that keep power growth abstract. Progression fantasy readers without a strong LitRPG preference, however, rate cultivation and soft-system stories nearly as high — suggesting these are genuinely different audiences with overlapping but distinct tastes.
 
 According to reader ratings on LitRPGTools.com, the top-performing titles in both categories share one trait: the power progression feels *earned*. Readers in both camps punish books where growth feels arbitrary. The difference is in the delivery mechanism — numbers on a screen versus demonstrated mastery.
 

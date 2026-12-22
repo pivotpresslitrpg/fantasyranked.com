@@ -10,7 +10,7 @@ featured: false
 
 Power fantasy is the genre of accelerating strength, systemic world-building, and character mastery. It is characterized by measurable progression mechanics, high-stakes conflict that scales with the protagonist's growth, and a deep investment in the rules that govern the story's world.
 
-Based on our analysis of 50,000+ titles tracked across the genre, July is shaping up to be a solid month for readers who want fresh series entry points and library edition upgrades worth revisiting. Here's what we're watching.
+July is shaping up to be a solid month for readers who want fresh series entry points and library edition upgrades worth revisiting. Here's what we're watching.
 
 ## Best New LitRPG Books to Read Right Now
 

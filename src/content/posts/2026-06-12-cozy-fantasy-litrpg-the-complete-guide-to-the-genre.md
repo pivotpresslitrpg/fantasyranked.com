@@ -16,7 +16,7 @@ If you've ever wanted the level-up dopamine of a classic LitRPG without the rele
 
 Cozy fantasy LitRPG replaces apocalyptic tension with everyday satisfaction. The protagonist isn't racing to save the world — they're building a farm, running a tavern, crafting potions, or cultivating a piece of land while the system quietly tallies their progress. Combat can still exist, but it's rarely the point. The point is *building something*.
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, cozy sub-genres have seen the steepest reader rating growth of any category over the past three years. According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy-tagged LitRPG titles average 4.3 stars compared to a genre-wide average of 3.9 stars — a meaningful gap that reflects how strongly readers bond with these books. Farming and crafting sub-genres specifically account for over 18% of new LitRPG releases, up from under 6% five years ago.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy-tagged LitRPG titles average 4.3 stars compared to a genre-wide average of 3.9 stars — a meaningful gap that reflects how strongly readers bond with these books. Farming and crafting sub-genres specifically account for over 18% of new LitRPG releases, up from under 6% five years ago.
 
 ## Who Is Cozy Fantasy LitRPG For?
 

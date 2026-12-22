@@ -10,7 +10,7 @@ featured: false
 
 Dungeon Crawler Carl sits at the intersection of brutal LitRPG systems and razor-sharp satire. It is characterized by high-stakes dungeon progression, deeply personal character voice, and a system that feels like it was designed by a sadistic game show producer.
 
-If you burned through Carl and Princess Donut's descent and you're now staring at a void-shaped hole in your reading list, we've got you covered. Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, these are the books most likely to scratch that exact itch.
+If you burned through Carl and Princess Donut's descent and you're now staring at a void-shaped hole in your reading list, we've got you covered. These are the books most likely to scratch that exact itch.
 
 ## What Books Are Most Similar to Dungeon Crawler Carl?
 

@@ -40,7 +40,7 @@ Ranked by practical reader value, based on our analysis of the platform's curren
 
 ## Why This Matters for Genre Navigation
 
-Based on our analysis of 50,000+ titles tracked across the power fantasy landscape, the single biggest friction point for new and returning readers isn't finding LitRPG — it's filtering it. When you're coming off a Dakota Krout Dungeon series binge or finishing Michael Chatfield's Iron Blooded Orphans arc, you need a next-read recommendation from someone who understands why you loved that specific progression structure.
+The single biggest friction point for new and returning readers isn't finding LitRPG — it's filtering it. When you're coming off a Dakota Krout Dungeon series binge or finishing Michael Chatfield's Iron Blooded Orphans arc, you need a next-read recommendation from someone who understands why you loved that specific progression structure.
 
 LitRPGTools.com is building toward that kind of contextual discovery. It's not finished — no database this ambitious is — but the infrastructure is coherent and the community data is already meaningful.
 

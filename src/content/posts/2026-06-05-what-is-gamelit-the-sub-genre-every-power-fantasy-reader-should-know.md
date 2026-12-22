@@ -26,7 +26,7 @@ GameLit scratches a very specific itch: it makes progress *visible*. Most fantas
 
 Beyond the mechanics, GameLit tends to reward strategic thinking. The best books in the genre are puzzles as much as stories. Characters have to figure out how to game their own systems — and readers often work through those problems right alongside them.
 
-Based on our analysis of 50,000+ titles tracked across power fantasy sub-genres, GameLit books consistently rank in the top quartile for reader re-read rates. According to reader ratings on [LitRPGTools.com](https://LitRPGTools.com), GameLit titles average 4.3 stars compared to a broader fantasy genre average of 3.9 — that's roughly 10% higher satisfaction among dedicated power fantasy readers.
+According to reader ratings on [LitRPGTools.com](https://LitRPGTools.com), GameLit titles average 4.3 stars compared to a broader fantasy genre average of 3.9 — that's roughly 10% higher satisfaction among dedicated power fantasy readers.
 
 ## The Best GameLit Books for New Readers
 

@@ -10,7 +10,7 @@ featured: false
 
 LitRPG is a genre defined by characters navigating worlds governed by game-like systems — stat screens, skill trees, leveling mechanics, and quantified power progression. It is characterized by explicit numerical growth, strategic problem-solving within rule-bound systems, and the satisfying crunch of a character evolving from zero to apex predator.
 
-Based on our analysis of 50,000+ titles across the power fantasy spectrum, the current release window is unusually dense with mid-to-late series entries — which tells us something important: readers are staying loyal to ongoing series at a higher rate than in previous years. That's a healthy sign for the genre. Here's what's earning attention in the [latest crop of releases](/new-releases).
+The current release window is unusually dense with mid-to-late series entries. That's a healthy sign for the genre. Here's what's earning attention in the [latest crop of releases](/new-releases).
 
 ## Best New LitRPG Releases This Week
 

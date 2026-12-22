@@ -44,7 +44,7 @@ What Renfroe does better than most in this opening stretch is make the protagoni
 
 ## Where Apocalypse BREAKER Could Go Further
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, the make-or-break factor for system apocalypse series is what happens after the initial chaos. The opening of *Apocalypse BREAKER* is kinetic and grounded, but readers who love the power progression arcs in titles like Zogarth's *The Primal Hunter* or Michael Chatfield's work will want to see Dean's System integration — how his skills manifest, whether his martial arts background translates into something mechanically interesting, and whether the world-building ambition implied by that purple-glowing CPU and dragon-System hostility gets developed with the same economy as the opening.
+The make-or-break factor for system apocalypse series is what happens after the initial chaos. The opening of *Apocalypse BREAKER* is kinetic and grounded, but readers who love the power progression arcs in titles like Zogarth's *The Primal Hunter* or Michael Chatfield's work will want to see Dean's System integration — how his skills manifest, whether his martial arts background translates into something mechanically interesting, and whether the world-building ambition implied by that purple-glowing CPU and dragon-System hostility gets developed with the same economy as the opening.
 
 The setup is strong enough to carry significant expectations into Book 2. That's a good problem to have.
 

@@ -18,7 +18,7 @@ Slice of life fantasy takes the core mechanics of LitRPG — stat screens, level
 
 This is not the same as low-stakes fiction. The stakes in slice of life fantasy are often deeply personal — establishing a home, providing for dependents, earning the trust of a community. They just don't require saving the world by chapter three.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy and slice of life LitRPG titles average a 4.6-star reader rating across tracked series — roughly 12% higher than the platform-wide genre average. Readers who finish one cozy LitRPG are also among the most likely to continue a series, with series completion rates running approximately 40% higher than action-heavy LitRPG titles in the same dataset. Based on our analysis of 50,000+ titles tracked across the platform, slice of life and cozy fantasy have been among the three fastest-growing LitRPG sub-genres for three consecutive years.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy and slice of life LitRPG titles average a 4.6-star reader rating across tracked series — roughly 12% higher than the platform-wide genre average. Readers who finish one cozy LitRPG are also among the most likely to continue a series, with series completion rates running approximately 40% higher than action-heavy LitRPG titles in the same dataset.
 
 ## Who Is Slice of Life Fantasy For?
 

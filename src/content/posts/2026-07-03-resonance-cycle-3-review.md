@@ -12,7 +12,7 @@ featured: true
 
 **Progression fantasy is the subgenre where growth is the story.** It is characterized by earned power accumulation, meaningful stat systems that reflect character development, and stakes that rise in proportion to the protagonist's capabilities. The best titles in the space — *Cradle* by Will Wight, *Dungeon Crawler Carl* by Matt Dinniman, *He Who Fights With Monsters* by Shirtaloon — succeed because the reader *feels* every level gained. Aaron Renfroe's *The Resonance Cycle* has been building toward that same payoff since book one, and *Past's Price* is where it finally lands.
 
-Based on our analysis of 50,000+ titles tracked across [LitRPGTools.com](https://litrpgtools.com), arc-finale books in LitRPG series experience an average 18% reader rating increase over their predecessors when the author successfully closes established plot threads while opening the next chapter. *Past's Price* is positioned to do exactly that.
+A strong arc finale closes established plot threads while opening the next chapter. *Past's Price* is positioned to do exactly that.
 
 ---
 

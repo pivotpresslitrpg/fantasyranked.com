@@ -28,7 +28,7 @@ Book 4 is what they were building toward.
 
 **Yes — and it has earned the right to be placed in the same sentence as the genre's defining works.**
 
-Based on our analysis of 50,000+ titles tracked across the power fantasy landscape, system apocalypse books that sustain mechanical coherence across four entries while escalating narrative stakes represent a small and elite tier. **Dungeon Crawler Carl** (Matt Dinniman) is the defining example: by Book 4, Dinniman had built a world so internally consistent that the system felt genuinely dangerous rather than arbitrary. Renfroe is doing the same thing with different tools.
+A system apocalypse series that keeps its mechanics coherent across four entries while escalating the narrative stakes is doing something hard. **Dungeon Crawler Carl** (Matt Dinniman) is the defining example: by Book 4, Dinniman had built a world so internally consistent that the system felt genuinely dangerous rather than arbitrary. Renfroe is doing the same thing with different tools.
 
 Where Dinniman uses satirical absurdism to generate tension, Renfroe uses architectural precision. The ability tree in Apocalypse Breaker isn't a flat shopping list of powers — it's a branching decision space where choices close off future options and open others. According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), readers consistently cite the build decisions as the series' primary driver of re-engagement across books. Book 4 takes that design philosophy further than any previous entry, presenting the protagonist with branching paths that carry genuine trade-offs with long-term implications.
 

@@ -14,7 +14,7 @@ LitRPG is a genre defined by game-like progression mechanics embedded in fiction
 
 LitRPGTools.com is a dedicated database and toolset for LitRPG and power fantasy readers. It combines a searchable book catalog with AI-powered generators and a community rating layer — all in one place. If you've ever spent twenty minutes asking Reddit what to read after finishing *Dungeon Crawler Carl* or *He Who Fights With Monsters*, this platform exists to answer that question systematically.
 
-Based on our analysis of 50,000+ titles tracked across the LitRPG and progression fantasy space, the single biggest friction point for readers isn't finding *any* book — it's finding the *right* book at the right power-fantasy intensity. LitRPGTools.com addresses that directly.
+The single biggest friction point for readers isn't finding *any* book — it's finding the *right* book at the right power-fantasy intensity. LitRPGTools.com addresses that directly.
 
 ## Top Features Worth Your Time
 

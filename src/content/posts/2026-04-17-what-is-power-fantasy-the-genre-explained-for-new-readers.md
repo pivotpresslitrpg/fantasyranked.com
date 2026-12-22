@@ -14,7 +14,7 @@ That's the clean definition. But if you've spent any real time reading in this s
 
 ## Why Power Fantasy Has Exploded in Popularity
 
-Power fantasy is now one of the dominant forces in indie and web fiction. According to community data from [LitRPGTools.com](https://litrpgtools.com), progression-focused titles consistently outperform general fantasy in reader engagement metrics, with power fantasy adjacent series averaging 23% more reviews per title than comparable epic fantasy releases in the same publishing windows. Based on our analysis of 50,000+ titles tracked across ranking systems, the power fantasy label — whether applied to LitRPG, cultivation fiction, dungeon core, or [system apocalypse](/rankings/best-system-apocalypse) — drives more reader discovery clicks than any other sub-genre tag on the site.
+Power fantasy is now one of the dominant forces in indie and web fiction. According to community data from [LitRPGTools.com](https://litrpgtools.com), progression-focused titles consistently outperform general fantasy in reader engagement metrics, with power fantasy adjacent series averaging 23% more reviews per title than comparable epic fantasy releases in the same publishing windows.
 
 The appeal is straightforward: readers want to feel the climb. Life is full of stagnation and setbacks. Power fantasy offers the inverse — a world where effort compounds, where the protagonist earns every win, and where the numbers (or the power level, or the cultivation realm) go up in ways that *mean something*.
 

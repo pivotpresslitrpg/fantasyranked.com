@@ -10,7 +10,7 @@ featured: false
 
 Power fantasy fiction is a broad genre built around protagonists who grow stronger through measurable, often numerical systems. It is characterized by explicit progression mechanics, escalating stakes tied to character power, and reader satisfaction derived from watching underdogs become forces of nature. Whether it's a dungeon crawler grinding floors or a cultivator chasing immortality, the core promise is the same: growth, mastery, and the thrill of watching a character earn their place at the top.
 
-Based on our analysis of 50,000+ titles across [LitRPGTools.com](https://litrpgtools.com) and community rating data, power fantasy as a category has seen a measurable surge in high-quality releases over the last quarter. According to community data from LitRPGTools.com, cultivation fiction titles have seen a 34% increase in new reader ratings year-over-year, while system apocalypse entries continue to dominate first-week readthrough rates — averaging 22% higher completion than the genre baseline. Here's what's been standing out in the new releases feed lately, and why these titles deserve your attention.
+Power fantasy as a category has had a strong run of high-quality releases over the last quarter. According to community data from LitRPGTools.com, cultivation fiction titles have seen a 34% increase in new reader ratings year-over-year, while system apocalypse entries continue to dominate first-week readthrough rates — averaging 22% higher completion than the genre baseline. Here's what's been standing out in the new releases feed lately, and why these titles deserve your attention.
 
 ## Best New LitRPG Books Released This Month
 

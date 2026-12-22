@@ -28,7 +28,7 @@ By the time *Knight Unleashed* opens, Ty is chained to a bench in a prison cell 
 
 **Yes — and specifically in the areas that matter most to long-term series readers.**
 
-Based on our analysis of 50,000+ titles tracked across the genre, Book 6 entries in LitRPG series face a specific structural challenge: they must reward invested readers without becoming inaccessible to anyone arriving mid-series. *Knight Unleashed* threads this better than most. The opening character sheet alone — tracking Ty's skills, merits, fractal charges, and equipment across a dozen categories — signals the kind of mechanical density that top-ranked LitRPG readers actively seek out.
+Book 6 entries in LitRPG series face a specific structural challenge: they must reward invested readers without becoming inaccessible to anyone arriving mid-series. *Knight Unleashed* threads this better than most. The opening character sheet alone — tracking Ty's skills, merits, fractal charges, and equipment across a dozen categories — signals the kind of mechanical density that top-ranked LitRPG readers actively seek out.
 
 Comparable titles come to mind immediately. **Dungeon Crawler Carl** (Matt Dinniman) uses a similar formula of protagonist-in-a-cage escalating to terrifying competence, and Renfroe matches that energy beat for beat in the prison escape sequence. Where Carl gets comedy and chaos, Ty gets something colder — three sentences from his goddess, and then he's simply *unleashed*. The prose doesn't over-explain it. The character sheet notification reads: *You have adapted to Law's restraints. You are unbound.* That's it. That restraint is effective.
 

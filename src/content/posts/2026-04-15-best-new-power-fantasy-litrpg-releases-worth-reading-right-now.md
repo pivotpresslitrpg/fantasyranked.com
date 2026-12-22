@@ -10,7 +10,7 @@ featured: false
 
 Power fantasy fiction is a genre defined by the systematic, satisfying progression of a protagonist's strength, abilities, or status within a rule-governed world. It is characterized by explicit leveling mechanics, escalating stakes, and a deep focus on character growth through conflict, training, or system mastery. Right now, the genre is producing some of its best work — and if you haven't checked [what's new](/new-releases) lately, you've got ground to cover.
 
-Based on our analysis of 50,000+ titles across LitRPG, cultivation, dungeon core, and [system apocalypse](/rankings/best-system-apocalypse) subgenres, the spring 2026 release window is leaning hard into tightly plotted progression arcs and world-building that rewards long-term readers. Here's what's earning attention.
+The spring 2026 release window is leaning hard into tightly plotted progression arcs and world-building that rewards long-term readers. Here's what's earning attention.
 
 ## Best New LitRPG Books in 2026
 

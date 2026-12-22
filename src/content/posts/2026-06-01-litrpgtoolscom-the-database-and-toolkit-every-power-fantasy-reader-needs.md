@@ -14,7 +14,7 @@ LitRPG is a genre defined by game-mechanic storytelling layered onto fantasy or 
 
 ## What Is LitRPGTools.com?
 
-LitRPGTools.com is a dedicated book database, community rating platform, and AI-powered creative toolkit for LitRPG, [cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/), progression fantasy, dungeon core, and [system apocalypse](/rankings/best-system-apocalypse) readers. Based on our analysis of 50,000+ titles tracked across the power fantasy space, no single platform currently combines searchable genre databases with reader-facing AI generation tools the way LitRPGTools does. It is the closest thing the genre has to a purpose-built home base.
+LitRPGTools.com is a dedicated book database, community rating platform, and AI-powered creative toolkit for LitRPG, [cultivation fiction](https://litrpgcritic.com/blog/what-is-cultivation-fiction/), progression fantasy, dungeon core, and [system apocalypse](/rankings/best-system-apocalypse) readers. It is the closest thing the genre has to a purpose-built home base.
 
 ## What Readers Can Actually Do on the Platform
 

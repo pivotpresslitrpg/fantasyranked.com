@@ -26,7 +26,7 @@ This is not a book that eases you in. It assumes you have done the reading.
 
 ## What Shadow in Madness Does Better Than Most Dark LitRPG
 
-The character sheet opening Renfroe provides is one of the more sophisticated we have seen in the genre. Based on our analysis of 50,000+ titles tracked across [LitRPGTools.com](https://litrpgtools.com) and community rankings, fewer than 15% of LitRPG series successfully integrate dual progression systems — class-based Catalyst abilities alongside a separate hardware-style SPITE upgrade tree — without creating stat bloat. Renfroe threads that needle cleanly. Kaden's SPITE unit and his Catalytic HUD function as distinct layers with genuine mechanical tension between them: SPITE is reliable, tactical, consistent; Catalyst abilities are flexible, contextual, and stranger.
+The character sheet opening Renfroe provides is one of the more sophisticated we have seen in the genre. It is not easy to integrate dual progression systems — class-based Catalyst abilities alongside a separate hardware-style SPITE upgrade tree — without creating stat bloat. Renfroe threads that needle cleanly. Kaden's SPITE unit and his Catalytic HUD function as distinct layers with genuine mechanical tension between them: SPITE is reliable, tactical, consistent; Catalyst abilities are flexible, contextual, and stranger.
 
 That duality shows up in the prose, not just on the stat sheet. When Kaden uses the **Momentum Array** to redirect mid-air and catch a window ledge with a chain-sword that he has to improvise into a grapple, the mechanics and the action beat are the same sentence. There is no pause to explain the system. You understand it because you watch it work.
 

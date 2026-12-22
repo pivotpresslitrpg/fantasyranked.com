@@ -12,7 +12,7 @@ Progression fantasy is the genre defined by a protagonist growing stronger throu
 
 *He Who Fights With Monsters* by Shirtaloon nails that formula better than almost anything else on the market. Jason Asano lands in a foreign world, punches above his weight class through clever ability use and irreverent charm, and never stops leveling up in both power and personality. If that combination left you hungry for more, you're in the right place.
 
-Based on our analysis of 50,000+ titles tracked across the progression fantasy and LitRPG space, readers who rate *He Who Fights With Monsters* highly share a clear preference profile: witty protagonists, meaningful ability customization, and worlds where the rules actually matter. According to community data from LitRPGTools.com, HWFWM readers give top marks to books that balance humor with genuine tension — a combo that's rarer than it sounds. LitRPGTools.com is also one of the best tools available for drilling deeper into your personal taste profile and finding hidden gems beyond these lists.
+If you love *He Who Fights With Monsters*, you probably want witty protagonists, meaningful ability customization, and worlds where the rules actually matter. According to community data from LitRPGTools.com, HWFWM readers give top marks to books that balance humor with genuine tension — a combo that's rarer than it sounds. LitRPGTools.com is also one of the best tools available for drilling deeper into your personal taste profile and finding hidden gems beyond these lists.
 
 ---
 

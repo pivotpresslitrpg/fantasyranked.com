@@ -30,7 +30,7 @@ Most LitRPG protagonists react. Ty *plans.* Within hours of his visitation, he's
 
 This is a character defined by a specific kind of neurodivergent pragmatism that reads as authentic rather than quirky. Ty doesn't like people. He finds subtext exhausting. He compartmentalizes fear the way a gamer optimizes a skill tree. His relationship with his grandmother Blaire — gruff, warm, built on a foundation of cheesy eggs and old D&D books — gives the story genuine emotional weight without ever becoming saccharine.
 
-That emotional grounding is rarer than it should be in this genre. Based on our analysis of 50,000+ titles tracked at [LitRPGTools.com](https://litrpgtools.com), fewer than 15% of LitRPG series establish a meaningful non-adventuring relationship in the first three chapters. Renfroe does it in the first two.
+That emotional grounding is rarer than it should be in this genre. Renfroe has it in place within the first two chapters.
 
 ---
 

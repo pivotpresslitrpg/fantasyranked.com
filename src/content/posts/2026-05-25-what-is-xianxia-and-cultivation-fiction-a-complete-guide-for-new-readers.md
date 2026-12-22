@@ -22,7 +22,7 @@ While wuxia (martial heroes) keeps things grounded in the mortal world, [cultiva
 
 According to community data from LitRPGTools.com, cultivation and xianxia-tagged titles have seen a 340% increase in reader list additions over the past three years, outpacing every other progression fantasy sub-genre in growth rate. Western authors adapting the format — blending cultivation's ranked power systems with LitRPG's stat transparency — now account for over 60% of the highest-rated cultivation titles on the platform.
 
-Based on our analysis of 50,000+ titles across LitRPG, progression fantasy, and cultivation fiction, the single most consistent driver of high reader ratings is the combination of *satisfying power progression* with *meaningful antagonist pressure*. Cultivation fiction delivers both in abundance. According to reader ratings on LitRPGTools.com, cultivation-adjacent titles average 4.4 stars compared to a 4.1 genre-wide average across all progression fantasy — roughly 7% higher than the baseline.
+The combination of *satisfying power progression* with *meaningful antagonist pressure* is hard to beat. Cultivation fiction delivers both in abundance. According to reader ratings on LitRPGTools.com, cultivation-adjacent titles average 4.4 stars compared to a 4.1 genre-wide average across all progression fantasy — roughly 7% higher than the baseline.
 
 The Western adaptation also benefits enormously from the rise of [isekai](/rankings/best-isekai-novels) and [system apocalypse](/rankings/best-system-apocalypse) readers who already love ranked power and systematic progression. Cultivation fiction is a natural next read for anyone who's burned through their progression fantasy shelf.
 

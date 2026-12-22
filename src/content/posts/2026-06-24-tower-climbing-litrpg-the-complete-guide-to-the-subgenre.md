@@ -20,7 +20,7 @@ This is distinct from dungeon-crawling (which tends to be more exploratory and l
 
 The appeal is structural as much as it is narrative. According to community data from [LitRPGTools.com](https://litrpgtools.com), tower climbing titles average 15% higher completion rates among readers than open-world LitRPG, suggesting that the defined progression arc keeps readers engaged to the end. There's a reason Dungeon Crawler Carl is one of the highest-rated series in the entire LitRPG space — the tower-style descent through the dungeon gives every volume a clear mission and a satisfying climb.
 
-Tower climbing also tends to attract the most system-heavy writing in LitRPG. Floors mean checkpoints. Checkpoints mean stat screens. Stat screens mean the kind of crunchy numbers content that the core LitRPG audience came for. Based on our analysis of 50,000+ titles tracked across the genre, tower and floor-based progression stories account for a disproportionate share of the top 100 community-rated LitRPG works — a testament to how well the format holds reader attention.
+Tower climbing also tends to attract the most system-heavy writing in LitRPG. Floors mean checkpoints. Checkpoints mean stat screens. Stat screens mean the kind of crunchy numbers content that the core LitRPG audience came for.
 
 It's also worth noting: tower climbing works across tonal registers. It can be grimdark (brutal survival, high mortality), comedic (Carl's snarky running commentary), or even cozy-adjacent. That flexibility has helped the subgenre grow faster than almost any other niche in power fantasy.
 

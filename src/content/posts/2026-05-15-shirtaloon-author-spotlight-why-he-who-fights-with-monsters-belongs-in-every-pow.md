@@ -12,7 +12,7 @@ Progression fantasy is a genre defined by the systematic, satisfying growth of a
 
 ## Who Is Shirtaloon?
 
-Shirtaloon is the pen name of an Australian author who built one of the largest dedicated readerships in modern progression fantasy almost entirely through Royal Road before transitioning to wide publication. Based on our analysis of 50,000+ titles tracked across the fantasy community, *He Who Fights With Monsters* consistently ranks as one of the top-rated long-running progression fantasy series available — a remarkable achievement in a genre where reader drop-off over multi-book arcs is common.
+Shirtaloon is the pen name of an Australian author who built one of the largest dedicated readerships in modern progression fantasy almost entirely through Royal Road before transitioning to wide publication. *He Who Fights With Monsters* is one of the best long-running progression fantasy series available — no small thing in a genre where reader drop-off over multi-book arcs is common.
 
 The numbers back this up. According to community data from LitRPGTools.com, *He Who Fights With Monsters* holds a reader retention rate across its published volumes that outperforms the genre average by over 30%. It's also one of the most-listed titles in "what should I read next?" threads across every major LitRPG and progression fantasy community online.
 

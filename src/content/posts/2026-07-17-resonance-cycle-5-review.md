@@ -22,7 +22,7 @@ That distinction matters. A lot.
 
 For readers coming in fresh: *The Resonance Cycle* is a multi-world LitRPG series spanning the worlds of Earth, Volar, and Ako. Protagonist Ty Monroe is a Divine Scion — a human chosen and augmented by gods to operate across all three worlds — navigating the political machinations of divine factions while managing a character sheet that would give most build-theory obsessives a headache in the best possible way. This is not a simple "portal to a game world" setup. It's a genuinely constructed cosmology with competing divine factions, an ancient enemy race called the Border Guard who literally eat gods, and a demon goddess named Aisling who is one of the more credible big-bad antagonists in recent LitRPG memory.
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, multi-world series that maintain distinct tonal and mechanical identities across settings represent fewer than 4% of published entries in the genre. *The Resonance Cycle* is one of those rare few that pulls it off.
+Keeping distinct tonal and mechanical identities across settings is a hard trick for any multi-world series. *The Resonance Cycle* pulls it off.
 
 ## Does Torn Shroud Work as a Book Five Entry?
 

@@ -10,7 +10,7 @@ featured: false
 
 [System apocalypse fiction](/rankings/best-system-apocalypse/) is a genre defined by sudden, world-altering change — a moment where rules are rewritten, survival becomes the baseline goal, and power must be earned through brutal trial. It is characterized by stat-based progression, high-stakes conflict, and protagonists who either adapt or die. Michael Chatfield works squarely in that tradition, and he does it with a particular intensity that readers either lock into immediately or get left behind by.
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy space, Chatfield occupies a distinctive corner of the market — one where the action never lets up and the systems feel purposeful rather than decorative. If you want a slow-burn character study, he may not be your first stop. If you want momentum, tactical thinking, and a protagonist who earns every level the hard way, he absolutely is.
+Chatfield occupies a distinctive corner of the market — one where the action never lets up and the systems feel purposeful rather than decorative. If you want a slow-burn character study, he may not be your first stop. If you want momentum, tactical thinking, and a protagonist who earns every level the hard way, he absolutely is.
 
 ## What Makes Michael Chatfield's Writing Distinctive
 

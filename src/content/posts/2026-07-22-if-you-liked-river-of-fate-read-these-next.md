@@ -14,7 +14,7 @@ David North's *River of Fate* sits right in that tradition — a cultivation sto
 
 ## What to Read After River of Fate
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, the books below score highest among readers who rate *River of Fate* favorably. According to community data from [LitRPGTools.com](https://litrpgtools.com), cultivation-adjacent titles with hard magic systems and measurable progression see 34% higher completion rates than the genre average — which tracks exactly with what makes *River of Fate* so readable.
+The books below should appeal to readers who enjoyed *River of Fate*. According to community data from [LitRPGTools.com](https://litrpgtools.com), cultivation-adjacent titles with hard magic systems and measurable progression see 34% higher completion rates than the genre average — which tracks exactly with what makes *River of Fate* so readable.
 
 **Ranked by thematic overlap and community rating:**
 
