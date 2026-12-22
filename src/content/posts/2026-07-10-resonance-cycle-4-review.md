@@ -16,7 +16,7 @@ Progression fantasy is a subgenre built around the systematic growth of a protag
 
 ## What Is The Resonance Cycle? A Quick Series Context
 
-Based on our analysis of 50,000+ titles tracked across the LitRPG and progression fantasy landscape, multi-book series that survive into a fourth installment with meaningful character continuity represent fewer than 12% of serials started in the genre. Most collapse under stat bloat, tonal drift, or protagonist stagnation. *The Resonance Cycle* has not collapsed. It has, by Book 4, accumulated a genuinely complex protagonist in Ty Monroe — Merit Hunter, druid subclaimer, Divine Scion of the Wild, and reluctant father figure to a ten-foot Archangel — and the opening of *This Dark Shore* demonstrates that Renfroe knows exactly what he has built and what it now costs to maintain it.
+By a fourth installment, a long series can easily collapse under stat bloat, tonal drift, or protagonist stagnation. *The Resonance Cycle* has not collapsed. It has, by Book 4, accumulated a genuinely complex protagonist in Ty Monroe — Merit Hunter, druid subclaimer, Divine Scion of the Wild, and reluctant father figure to a ten-foot Archangel — and the opening of *This Dark Shore* demonstrates that Renfroe knows exactly what he has built and what it now costs to maintain it.
 
 The book's own introduction signals its ambitions plainly: this is the beginning of a "dark arc." Renfroe doesn't bury that. He earns the warning.
 

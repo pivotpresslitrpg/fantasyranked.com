@@ -20,7 +20,7 @@ What separates dungeon crawlers from broader LitRPG is the structural constraint
 
 ## What Makes Dungeon Crawlers So Appealing?
 
-The appeal is layered, and based on our analysis of 50,000+ titles across the power fantasy space, dungeon crawlers consistently outperform genre averages in reader satisfaction for three specific reasons.
+The appeal is layered, and it comes down to three specific things.
 
 First, **stakes are always visible**. Every floor is a checkpoint. Readers always know where the protagonist stands relative to the challenge ahead. Second, **loot and progression feel earned**. Dungeon systems typically have stricter reward structures than open-world progression stories — you clear the boss, you get the drop. The loop is satisfying in a way that mirrors the best ARPGs and roguelikes. Third, **the social dynamics inside dungeons are rich**. Alliances, betrayals, competing parties, factions trying to exploit the system — dungeon crawlers breed political tension naturally.
 

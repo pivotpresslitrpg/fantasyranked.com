@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "cultivation", "dungeon core", "isekai",
 featured: false
 ---
 
-Power fantasy fiction is a genre defined by characters who grow stronger through measurable, systematic progression. It is characterized by stat systems or cultivation ranks, escalating challenges that test earned power, and a deeply satisfying loop of effort rewarded with tangible advancement. Based on our analysis of 50,000+ titles across LitRPG, cultivation, [isekai](/rankings/best-isekai-novels/), and dungeon core fiction, the genre has never been more varied — or more crowded. Here's what actually deserves your attention from this month's [new releases](/new-releases/).
+Power fantasy fiction is a genre defined by characters who grow stronger through measurable, systematic progression. It is characterized by stat systems or cultivation ranks, escalating challenges that test earned power, and a deeply satisfying loop of effort rewarded with tangible advancement. The genre feels more varied — and more crowded — than ever. Here's what actually deserves your attention from this month's [new releases](/new-releases/).
 
 ## Best New LitRPG Releases This Month
 

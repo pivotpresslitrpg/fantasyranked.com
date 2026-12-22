@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "isekai", "dungeon core", "new releases"
 featured: false
 ---
 
-Power fantasy fiction is a genre defined by the systematic acquisition of strength, skill, and agency. It is characterized by measurable progression mechanics, escalating stakes, and protagonists who grow from underdogs into forces the world must reckon with. That framework — whether delivered through LitRPG stat screens, cultivation breakthroughs, or system apocalypse survival — is what keeps readers coming back book after book. Based on our analysis of 50,000+ titles across the genre, series longevity and consistent reader satisfaction are highest when authors commit hard to that core loop. This week's new releases roundup has some solid entries that understand the assignment.
+Power fantasy fiction is a genre defined by the systematic acquisition of strength, skill, and agency. It is characterized by measurable progression mechanics, escalating stakes, and protagonists who grow from underdogs into forces the world must reckon with. That framework — whether delivered through LitRPG stat screens, cultivation breakthroughs, or system apocalypse survival — is what keeps readers coming back book after book. Series last, and readers stay satisfied, when authors commit hard to that core loop. This week's new releases roundup has some solid entries that understand the assignment.
 
 ## Best New LitRPG Releases This Week
 

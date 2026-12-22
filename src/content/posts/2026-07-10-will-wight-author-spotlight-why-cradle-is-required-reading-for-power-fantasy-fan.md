@@ -14,8 +14,6 @@ Progression fantasy is a genre defined by characters who grow measurably stronge
 
 Will Wight is one of the most widely read authors in the progression fantasy and cultivation fiction space, best known for the **Cradle** series — a sixteen-book cultivation epic that is, by any reasonable measure, a landmark of the genre. He writes at a pace most authors dream about, with prose that is tight, propulsive, and almost engineered for forward momentum. There is no wasted space in a Will Wight chapter. Every scene either develops character, advances the plot, or raises the stakes — and usually all three at once.
 
-Based on our analysis of 50,000+ titles tracked across the power fantasy space, Cradle consistently ranks among the top five most-completed series in the community, which is a remarkable stat in a genre where readers jump between a dozen ongoing serials at any given time.
-
 ## What Makes Cradle Stand Out
 
 The Cradle series operates on a cultivation framework — practitioners advance through ranked stages by refining their madra (a form of spiritual energy) and mastering increasingly powerful techniques. Think xianxia DNA fused with Western epic fantasy pacing and a cast of characters you actually care about. That last part is what separates Wight from the competition.

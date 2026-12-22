@@ -12,7 +12,7 @@ featured: true
 
 Progression fantasy is the subgenre where character power growth is systematic, earned, and central to the narrative. It is characterized by visible stat advancement, escalating stakes tied directly to the protagonist's capabilities, and a world whose rules the reader learns alongside the hero. *Torn Shroud*, the fifth book in Aaron Renfroe's *The Resonance Cycle*, does all three — and then keeps stacking.
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, multi-volume series that sustain mechanical complexity past book three without losing narrative momentum represent fewer than 12% of the genre. *Torn Shroud* is firmly in that minority.
+Multi-volume series that sustain mechanical complexity past book three without losing narrative momentum are hard to find. *Torn Shroud* manages it.
 
 ---
 

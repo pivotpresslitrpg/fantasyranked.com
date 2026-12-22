@@ -12,7 +12,7 @@ featured: true
 
 [Progression fantasy](/rankings/top-power-fantasy-books/) is a subgenre defined by a protagonist's deliberate, measurable growth through systems, power thresholds, and escalating conflict. It is characterized by class mechanics, stat tracking, and narrative stakes that hinge on the gap between where a character is and where they need to be. *Theater of War*, the second book in Aaron Renfroe's *The Resonance Cycle*, does all of that — and then bends the framework in ways that most entries in the genre don't attempt.
 
-Based on our analysis of 50,000+ titles tracked across the LitRPG and progression fantasy landscape, the books that consistently hold reader loyalty past book two are the ones that commit to something beyond pure power escalation. Renfroe commits. Hard.
+The books that consistently hold reader loyalty past book two are the ones that commit to something beyond pure power escalation. Renfroe commits. Hard.
 
 ---
 

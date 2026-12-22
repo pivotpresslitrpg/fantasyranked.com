@@ -12,7 +12,7 @@ featured: true
 
 **LitRPG crafting fantasy** is a subgenre where the protagonist's primary power loop revolves around building, assembling, or designing objects or creatures within a game-like system. It is characterized by detailed item creation mechanics, resource management, and progression that rewards ingenuity over raw combat power.
 
-Based on our analysis of 50,000+ titles tracked across the LitRPG and progression fantasy space, crafting-focused protagonists are among the least common lead archetypes — and when they land, they tend to develop cult followings that outlast flash-in-the-pan combat grinders. *Father of Constructs* by Aaron Renfroe is positioned squarely in that territory, and from the first chapter, it's doing something the top of the genre doesn't do nearly enough: it earns its emotional stakes before it earns its power fantasy.
+Crafting-focused protagonists don't get the lead nearly often enough — and when they land, they tend to develop cult followings that outlast flash-in-the-pan combat grinders. *Father of Constructs* by Aaron Renfroe is positioned squarely in that territory, and from the first chapter, it's doing something the top of the genre doesn't do nearly enough: it earns its emotional stakes before it earns its power fantasy.
 
 ---
 

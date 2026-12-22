@@ -12,7 +12,7 @@ LitRPG is a genre defined by game-like mechanics layered onto fantasy or specula
 
 ## Who Is Dakota Krout?
 
-Dakota Krout is one of the founding voices of English-language LitRPG and progression fantasy. He began self-publishing his **Divine Dungeon** series in 2016, at a time when the genre was still finding its footing on Western shelves. That series — and the **Completionist Chronicles** that followed — helped establish narrative patterns that dozens of authors have since built on. Based on our analysis of 50,000+ titles tracked across the progression fantasy landscape, Krout consistently ranks among the most-read and most-recommended authors for readers new to the genre.
+Dakota Krout is one of the founding voices of English-language LitRPG and progression fantasy. He began self-publishing his **Divine Dungeon** series in 2016, at a time when the genre was still finding its footing on Western shelves. That series — and the **Completionist Chronicles** that followed — helped establish narrative patterns that dozens of authors have since built on. Krout is an easy author to recommend to readers new to the genre.
 
 ## What Makes Dakota Krout's Writing Distinctive?
 

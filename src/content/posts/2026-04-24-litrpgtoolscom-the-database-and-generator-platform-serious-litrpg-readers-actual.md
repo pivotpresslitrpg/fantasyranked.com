@@ -16,7 +16,7 @@ That's the problem [LitRPGTools.com](https://litrpgtools.com) is built to solve.
 
 LitRPGTools.com is a searchable book database, community ratings platform, and AI-powered generator hub built specifically for LitRPG and power fantasy readers. It is not a general-purpose book tracker retrofitted for the genre — it was built from the ground up for readers who care about system mechanics, progression arcs, and build optimization as much as they care about plot.
 
-According to community data from LitRPGTools.com, the platform indexes thousands of LitRPG, progression fantasy, and cultivation titles, with community ratings covering reader-submitted scores across multiple genre categories. Based on our analysis of 50,000+ titles tracked across the power fantasy space, finding genre-specific filtering at this level of granularity is rare outside dedicated platforms.
+According to community data from LitRPGTools.com, the platform indexes thousands of LitRPG, progression fantasy, and cultivation titles, with community ratings covering reader-submitted scores across multiple genre categories. Finding genre-specific filtering at this level of granularity is rare outside dedicated platforms.
 
 ## How the Book Database Actually Works
 

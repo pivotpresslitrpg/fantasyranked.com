@@ -26,8 +26,6 @@ System Apocalypse is the entry point for readers who come from post-apocalyptic 
 
 It rewards readers who enjoy min-maxing (the System creates optimization puzzles), character resilience arcs (the protagonist starts weak and ends terrifying), and world-building that asks: what would real institutions, governments, and communities look like if this happened tomorrow?
 
-Based on our analysis of 50,000+ titles across the power fantasy landscape, System Apocalypse consistently tops engagement metrics among readers aged 18–35 who cross over from video game culture.
-
 ## The Best System Apocalypse Books to Start With
 
 These recommendations are drawn from standout titles across the sub-genre and reflect both critical consensus and community performance. See the full [best System Apocalypse rankings](/rankings/best-system-apocalypse) for expanded lists.

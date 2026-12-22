@@ -10,7 +10,7 @@ featured: false
 
 Progression fantasy is a genre defined by measurable growth — characters who get stronger, smarter, or more capable through structured systems of levels, skills, and cultivation. It is characterized by satisfying power curves, meaningful challenge scaling, and the constant tension between where a protagonist is and where they need to be.
 
-Based on our analysis of 50,000+ titles in the power fantasy space, the releases hitting shelves right now span a genuinely wide range — from dungeon core builders to cozy slice-of-life LitRPG to cultivation-flavored delivery runs. Here's what's worth your attention.
+The releases hitting shelves right now span a genuinely wide range — from dungeon core builders to cozy slice-of-life LitRPG to cultivation-flavored delivery runs. Here's what's worth your attention.
 
 ## Best New LitRPG and Progression Fantasy Releases This Week
 

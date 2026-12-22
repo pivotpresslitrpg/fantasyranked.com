@@ -10,7 +10,7 @@ featured: false
 
 The Resonance Cycle is a system-driven LitRPG series built around skill synergy, tight mechanical progression, and a protagonist who earns every power spike through smart play rather than luck. It is characterized by satisfying build crafting, escalating stakes, and the kind of rules-consistent magic system that makes readers want to theorize about optimal loadouts between chapters.
 
-If that formula hooked you, you're in the right place. Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, the books below hit the same core beats — mechanically grounded systems, meaningful character growth, and momentum that keeps you reading at 2 a.m.
+If that formula hooked you, you're in the right place. The books below hit the same core beats — mechanically grounded systems, meaningful character growth, and momentum that keeps you reading at 2 a.m.
 
 ## What Books Are Similar to The Resonance Cycle?
 

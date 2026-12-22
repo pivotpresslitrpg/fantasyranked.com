@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "dungeon core", "portal fantasy", "new r
 featured: false
 ---
 
-Power fantasy fiction is a genre defined by systematic character growth, clearly tracked progression mechanics, and the satisfaction of watching an underdog become something extraordinary. It is characterized by stat systems and leveling, escalating challenges that demand mastery, and a reader experience built around earned power. Based on our analysis of 50,000+ titles across [LitRPGTools.com](https://LitRPGTools.com), the genre continues to expand — and this month brought a genuinely interesting mix of new and continuing series worth flagging.
+Power fantasy fiction is a genre defined by systematic character growth, clearly tracked progression mechanics, and the satisfaction of watching an underdog become something extraordinary. It is characterized by stat systems and leveling, escalating challenges that demand mastery, and a reader experience built around earned power. The genre continues to expand — and this month brought a genuinely interesting mix of new and continuing series worth flagging.
 
 ## Best New LitRPG and Progression Fantasy Releases This Month
 

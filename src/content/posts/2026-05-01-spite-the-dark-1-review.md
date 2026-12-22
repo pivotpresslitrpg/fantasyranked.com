@@ -24,7 +24,7 @@ That's the hook, and it's a genuinely good one. Where most [system apocalypse](/
 
 ## How Does *Spite the Dark* Compare to Top LitRPG Titles?
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, the opening-chapter inversion — where the protagonist enters the system with foreknowledge rather than ignorance — appears in fewer than 8% of system apocalypse narratives. That alone puts *Spite the Dark* in a structurally distinct minority.
+The opening-chapter inversion — where the protagonist enters the system with foreknowledge rather than ignorance — gives *Spite the Dark* a structural identity of its own.
 
 The comparison that comes to mind fastest is *Dungeon Crawler Carl* by Matt Dinniman, not because the tones are similar (they aren't — Renfroe is playing this straight where Dinniman leans into absurdist comedy), but because both books commit to a protagonist with a specific skill profile that shapes every mechanical choice. Kaden's pre-system stat sheet is one of the more thoughtful openings in recent LitRPG memory: **Marksman 8 (Expert), Stealth 7 (Expert), Military Special Operations 7 (Expert)**. These aren't random numbers. They're a character study before the character says a word.
 

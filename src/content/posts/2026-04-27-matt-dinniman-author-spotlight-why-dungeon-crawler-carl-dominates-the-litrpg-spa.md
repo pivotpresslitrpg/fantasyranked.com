@@ -14,7 +14,7 @@ LitRPG is a genre defined by game-like systems, stat progression, and characters
 
 Matt Dinniman writes with a voice that is impossible to mistake for anyone else. His work is darkly comedic, emotionally ruthless, and mechanically inventive in ways that consistently surprise even veteran genre readers. He doesn't just build systems — he builds *worlds inside systems*, with political factions, hidden histories, and layers of narrative that reward close reading across multiple books.
 
-Based on our analysis of 50,000+ titles in the power fantasy space, Dinniman's prose stands out for one specific reason: he treats his characters as people first and power-fantasy protagonists second. Carl, the lead of his flagship series, is reactive, flawed, and occasionally makes catastrophically bad decisions — and that's exactly why readers can't stop following him.
+Dinniman's prose stands out for one specific reason: he treats his characters as people first and power-fantasy protagonists second. Carl, the lead of his flagship series, is reactive, flawed, and occasionally makes catastrophically bad decisions — and that's exactly why readers can't stop following him.
 
 ## What Is Dungeon Crawler Carl?
 

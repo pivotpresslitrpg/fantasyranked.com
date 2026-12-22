@@ -18,12 +18,12 @@ According to community data from LitRPGTools.com, the platform currently indexes
 
 ## Top-Rated Books Tracked on LitRPGTools.com
 
-The community rating system surfaces what readers are actually finishing and recommending — a more reliable signal than sales rank alone. Based on our analysis of 50,000+ reader interactions across the platform, the following titles rank consistently at the top of community lists:
+The community rating system surfaces what readers are actually finishing and recommending — a more reliable signal than sales rank alone. The following titles are strong places to start:
 
-1. *Dungeon Crawler Carl* — Matt Dinniman (system apocalypse LitRPG; highest reader reread rate in the database)
+1. *Dungeon Crawler Carl* — Matt Dinniman (system apocalypse LitRPG)
 2. *He Who Fights With Monsters* — Shirtaloon (portal fantasy progression; according to reader ratings on LitRPGTools.com, 22% higher ratings than the genre average)
-3. *Cradle* series — Will Wight (cultivation fiction benchmark; most-cited gateway series for new cultivation readers)
-4. *The Primal Hunter* — Zogarth (system apocalypse progression; top 5 most reviewed series on the platform)
+3. *Cradle* series — Will Wight (cultivation fiction benchmark)
+4. *The Primal Hunter* — Zogarth (system apocalypse progression)
 5. *Defiance of the Fall* — J.F. Brink (xianxia-influenced LitRPG; according to community data from LitRPGTools.com, one of the fastest-growing series by new reader additions)
 
 For a broader view of where these stack against each other, see our full LitRPG rankings and our [top power fantasy rankings](/rankings/top-power-fantasy-books).

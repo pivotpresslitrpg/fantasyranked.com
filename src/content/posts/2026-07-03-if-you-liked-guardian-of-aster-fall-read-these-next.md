@@ -36,7 +36,7 @@ Aaron Renfroe is one of the most underrated names in LitRPG right now. Father of
 
 **5. Overpowered Wizard — Hunter Mythos (5.0★)**
 
-Based on our analysis of 50,000+ titles in the [top power fantasy rankings](/rankings/top-power-fantasy-books/), Overpowered Wizard punches above its profile. The progression curve is steep and deeply satisfying, and the magical systems have the kind of internal consistency that Aster Fall fans demand.
+Overpowered Wizard punches above its profile. The progression curve is steep and deeply satisfying, and the magical systems have the kind of internal consistency that Aster Fall fans demand.
 
 **6. A Small Town in Southern Illvaria — Acaswell (5.0★)**
 

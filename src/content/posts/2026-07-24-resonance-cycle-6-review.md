@@ -12,7 +12,7 @@ featured: true
 
 **Progression fantasy is the art of watching a character outgrow every cage built to hold them.** It is characterized by escalating power systems, hard-won stat gains, and a protagonist whose growth feels earned rather than handed to them — and by Book 6 of Aaron Renfroe's *The Resonance Cycle*, Ty Monroe has outgrown more cages than most LitRPG protagonists encounter in an entire series.
 
-Based on our analysis of 50,000+ titles across LitRPG, system apocalypse, cultivation, and dungeon core, late-series progression fantasy is one of the hardest subgenre positions to hold. Power creep kills stakes. Bloated ability lists obscure the character underneath. Most series lose the thread by Book 4. *Knight Unleashed* doesn't just hold the thread — it pulls it taut.
+Late-series progression fantasy is one of the hardest subgenre positions to hold. Power creep kills stakes. Bloated ability lists obscure the character underneath. Most series lose the thread by Book 4. *Knight Unleashed* doesn't just hold the thread — it pulls it taut.
 
 ---
 

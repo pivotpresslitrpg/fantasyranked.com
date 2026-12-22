@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "new releases", "system apocalypse", "cu
 featured: false
 ---
 
-LitRPG is a genre of fiction in which characters experience the world through game-like mechanics — levels, stats, skill trees, and status screens. It is characterized by explicit numerical progression, system-driven world-building, and a protagonist whose growth is measurable and satisfying in a deeply mechanical way. Based on our analysis of 50,000+ titles across the power fantasy landscape, the genre continues to expand at a pace that makes even dedicated readers feel behind. Here's what's new and worth knowing about this month.
+LitRPG is a genre of fiction in which characters experience the world through game-like mechanics — levels, stats, skill trees, and status screens. It is characterized by explicit numerical progression, system-driven world-building, and a protagonist whose growth is measurable and satisfying in a deeply mechanical way. The genre continues to expand at a pace that makes even dedicated readers feel behind. Here's what's new and worth knowing about this month.
 
 ## Best New LitRPG Releases This Month
 

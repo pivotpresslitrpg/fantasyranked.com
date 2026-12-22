@@ -20,7 +20,7 @@ Some stories blend both. A character might die in a fantasy world, get reincarna
 
 ## Why Reincarnation Fantasy Is Exploding in Popularity
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy landscape, reincarnation fantasy ranks among the top five most-requested sub-genre tags from readers on [LitRPGTools.com](https://litrpgtools.com). According to community data from LitRPGTools.com, reincarnation-tagged titles carry an average community rating approximately 11% higher than the broader LitRPG genre average — suggesting that readers who find this sub-genre tend to stick with it hard. According to community data from LitRPGTools.com, series in this category also show some of the highest series completion rates, with over 70% of readers who start a reincarnation fantasy series going on to read at least three books.
+According to community data from LitRPGTools.com, reincarnation-tagged titles carry an average community rating approximately 11% higher than the broader LitRPG genre average — suggesting that readers who find this sub-genre tend to stick with it hard. According to community data from LitRPGTools.com, series in this category also show some of the highest series completion rates, with over 70% of readers who start a reincarnation fantasy series going on to read at least three books.
 
 The appeal is obvious once you understand it. There's something uniquely satisfying about a protagonist who *knows things*. Whether they're avoiding past mistakes, outmaneuvering enemies who don't know they've already lost, or rebuilding power they once had, the dramatic irony is built in. Readers get the underdog starting point and the genius mastermind simultaneously.
 

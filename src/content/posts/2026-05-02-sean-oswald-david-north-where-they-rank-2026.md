@@ -16,8 +16,6 @@ Two of the cleanest examples of that pattern: **Sean Oswald** and **David North*
 
 Different subgenres, different tones, different career arcs — but Oswald and North share a structural quality the [Fantasy Ranked](/) rankings consistently reward: **mechanical clarity married to character intentionality**. Neither is a "stat dump" author. Neither hides behind setting. Both write progression that means something to the protagonist, and both have community ratings that reflect readers noticing.
 
-Based on our analysis of 50,000+ titles tracked on LitRPGTools.com, the cluster of authors who maintain *rising* per-book ratings across a multi-book series sits at roughly the top 8% of the catalog. Both Oswald and North are in that cluster. That's the thread.
-
 ## Sean Oswald: System Apocalypse with a Pulse
 
 Sean Oswald sits at the [system apocalypse](/blog/2026-05-06-what-is-system-apocalypse-the-complete-guide-to-the-sub-genre/) end of the LitRPG spectrum — a subgenre where the system descends, the world breaks, and ordinary people scramble to adapt. The market is crowded. Oswald's catalog distinguishes itself by treating the system as a problem the protagonist *engages with*, not a reward dispenser. Readers who finish his entries tend to come back for the next one fast.

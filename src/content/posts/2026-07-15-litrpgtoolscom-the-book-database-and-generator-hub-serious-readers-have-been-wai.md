@@ -10,7 +10,7 @@ featured: false
 
 LitRPG is a fiction genre defined by game-like mechanics embedded directly into the narrative — characters gain levels, acquire skills, and interact with explicit systems that shape the story's progression. It is characterized by stat screens and character sheets, quantified power growth, and stories where the rules of the world function like the rules of a game.
 
-Finding the right book in this space has always been harder than it should be. The genre has exploded — based on our analysis of 50,000+ titles across LitRPG, progression fantasy, cultivation, dungeon core, and system apocalypse subgenres, the release pace has accelerated faster than any major retail discovery algorithm has kept up with. That's the gap [LitRPGTools.com](https://litrpgtools.com) is built to fill.
+Finding the right book in this space has always been harder than it should be. The genre has exploded, and the major retail discovery algorithms have struggled to keep up. That's the gap [LitRPGTools.com](https://litrpgtools.com) is built to fill.
 
 ## What Is LitRPGTools.com and Who Is It For
 

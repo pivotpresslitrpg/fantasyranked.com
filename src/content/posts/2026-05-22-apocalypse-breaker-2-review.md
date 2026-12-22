@@ -28,7 +28,7 @@ This is intentional comedy embedded in power fantasy scaffolding, and it works b
 
 ## How Does the LitRPG Crunch Hold Up?
 
-Based on our analysis of 50,000+ titles catalogued through [LitRPGTools.com](https://litmrpgtools.com), stat-heavy system apocalypse series live or die on one question: does the crunch create tension, or does it just create noise?
+Stat-heavy system apocalypse series live or die on one question: does the crunch create tension, or does it just create noise?
 
 Renfroe answers that question well. Three specific design decisions stand out:
 

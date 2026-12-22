@@ -14,9 +14,7 @@ Aaron Renfroe's *Apocalypse Breaker* nails that formula hard. The system drops, 
 
 ## What Books Are Similar to Apocalypse Breaker?
 
-The best books like *Apocalypse Breaker* combine aggressive system mastery, high-stakes apocalyptic settings, and a protagonist who earns their power rather than stumbling into it. Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy space, the following recommendations rank highest for readers who rated *Apocalypse Breaker* 4 stars or above.
-
-**Ranked by reader similarity score and community ratings on [LitRPGTools.com](https://LitRPGTools.com):**
+The best books like *Apocalypse Breaker* combine aggressive system mastery, high-stakes apocalyptic settings, and a protagonist who earns their power rather than stumbling into it. The following recommendations are for readers who loved *Apocalypse Breaker*.
 
 **1. Dungeon Crawler Carl — Matt Dinniman**
 If *Apocalypse Breaker* hooked you on a world that flips overnight into a brutal game, *Dungeon Crawler Carl* is the clearest next read. Dinniman adds savage humor and relentless creativity to the survival formula, and the system depth here is among the best in the genre. According to community data from [LitRPGTools.com](https://LitRPGTools.com), *Dungeon Crawler Carl* carries a 15% higher reader satisfaction score than the [system apocalypse genre average](/rankings/best-system-apocalypse).

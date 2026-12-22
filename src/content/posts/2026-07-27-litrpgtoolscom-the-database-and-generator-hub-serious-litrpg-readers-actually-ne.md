@@ -40,7 +40,7 @@ The platform's AI-powered tools — character build generators, skill tree build
 
 For readers, running your favorite character archetype through the build generator and comparing outputs is the kind of engagement the genre is built for. According to community data from LitRPGTools.com, users who interact with at least one generator tool show a 41% higher rate of leaving a book rating — meaning the gamification layer actually deepens critical engagement rather than replacing it.
 
-Based on our analysis of power fantasy titles across 50,000+ reader interactions in the genre, the readers who engage most deeply with mechanical systems — the ones who argue J.F. Brink's skill progression in Defiance of the Fall versus Michael Chatfield's approach in The Trapped Mind Project — are exactly the audience this toolset is designed for.
+The readers who engage most deeply with mechanical systems — the ones who argue J.F. Brink's skill progression in Defiance of the Fall versus Michael Chatfield's approach in The Trapped Mind Project — are exactly the audience this toolset is designed for.
 
 ## Worth Your Time If You Read in This Genre
 
