@@ -24,7 +24,7 @@ The best Dungeon Crawler Carl read-alikes share at least two of three traits: a 
 
 3. **Warbreaker's Rise** by Troy Osgood — This [system apocalypse](/rankings/best-system-apocalypse) opener delivers tight pacing and a system that feels genuinely dangerous. Fans of Carl's Earth-swallowed-by-a-game premise will find a lot to love here.
 
-4. **System Reborn** by Kaz Hunter — A time-loop system apocalypse with a protagonist who's been through the grinder and comes back swarter.
+4. **System Reborn** by Kaz Hunter — A time-loop system apocalypse with a protagonist who's been through the grinder and comes back smarter.
 
 5. **The Janitor Killed the World Boss** by Aaron Renfroe — The title alone carries Carl energy. Renfroe's Father of Constructs opener is a wildly creative LitRPG with a blue-collar protagonist punching way above his weight class.
 

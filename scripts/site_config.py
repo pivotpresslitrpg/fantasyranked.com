@@ -104,11 +104,10 @@ CONFIG = {
             ),
         },
         {
-            'name': 'Community Rankings Database',
+            'name': 'Community Rankings',
             'description': (
-                'Reader-powered ratings on LitRPGTools.com — the most comprehensive '
-                'community data for LitRPG and power fantasy, powering the rankings '
-                'on this site.'
+                'Reader ratings on LitRPGTools.com set the order of the ranking '
+                'pages on this site.'
             ),
         },
         {

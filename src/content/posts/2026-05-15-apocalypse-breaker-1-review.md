@@ -10,7 +10,7 @@ featured: true
 
 # Apocalypse BREAKER Review: The System Apocalypse LitRPG That Hits the Ground Sprinting
 
-System apocalypse LitRPG is a subgenre defined by the sudden, violent intrusion of a game-like System into the real world, upending civilization and forcing ordinary people into extraordinary circumstances. It is characterized by rapid-onset conflict, power progression that emerges from survival rather than choice, and protagonists whose pre-System lives directly shape how they adapt and fight. Aaron Renfroe's *Apocalypse BREAKER* is a sharp, efficient entry in that tradition — and based on its opening movement alone, it belongs in the conversation alongside the [best system apocalypse fiction](https://rankings/best-system-apocalypse) being written right now.
+System apocalypse LitRPG is a subgenre defined by the sudden, violent intrusion of a game-like System into the real world, upending civilization and forcing ordinary people into extraordinary circumstances. It is characterized by rapid-onset conflict, power progression that emerges from survival rather than choice, and protagonists whose pre-System lives directly shape how they adapt and fight. Aaron Renfroe's *Apocalypse BREAKER* is a sharp, efficient entry in that tradition — and based on its opening movement alone, it belongs in the conversation alongside the [best system apocalypse fiction](/rankings/best-system-apocalypse/) being written right now.
 
 ---
 
